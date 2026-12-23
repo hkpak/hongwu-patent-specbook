@@ -1,0 +1,3391 @@
+{
+  "schema": "hongwu-patents-merged/v1",
+  "title": "홍우(MAT-06) 특허 마쿠시 스크랩북 — 1·2·3·4차 통합 데이터",
+  "generated_at": "2026-12-23 11:20 KST",
+  "count": 32,
+  "counts": {
+    "total": 32,
+    "by_category": {
+      "MR-TADF / 붕소": 29,
+      "기타 / 비-MR": 1,
+      "소자": 1,
+      "착물": 1
+    },
+    "by_status_group": {
+      "granted": 7,
+      "pending": 25
+    },
+    "by_pub_kind": {
+      "B": 5,
+      "A": 27
+    },
+    "image_yes": 24,
+    "image_no": 8,
+    "missing_image_ids": [
+      "CN122071485A",
+      "CN120842255A",
+      "CN120865265A",
+      "CN121085951A",
+      "CN121426825A",
+      "CN121405727A",
+      "CN122940771A",
+      "CN122978157A"
+    ],
+    "b_substitute_ids": [
+      "CN117050101B",
+      "CN117209517B",
+      "CN117263964B"
+    ],
+    "batch_counts": {
+      "batch1": 5,
+      "batch2": 10,
+      "batch3_4": 17
+    },
+    "split_pairs": [
+      [
+        "CN119039334A",
+        "CN119039335A"
+      ],
+      [
+        "CN120865265A",
+        "CN120842255A"
+      ],
+      [
+        "CN122978157A",
+        "CN122940771A"
+      ]
+    ]
+  },
+  "approved_rules": [
+    "등록 B 도면 미제공 건(CN117050101B·CN117209517B·CN117263964B)은 공개 A 공보 PDF 원본 도면 발췌로 대체하고 '등록 B의 도면이 아닌 공개 A 공보 도면'임을 캡션·상세에 명시",
+    "CN117050101B 청구항 1의 R1·R2 구조 3종은 '공개 A 공보 기준 참고 후보 (등록 B 원문 도면 미확정)'임을 명시",
+    "한자 0자(정규식 [\\u4e00-\\u9fff] hits=0) · 가상 도면 생성 금지"
+  ],
+  "sources": [
+    "patents_batch1.json",
+    "patents_batch2.json",
+    "patents_batch3_4.json"
+  ],
+  "patents": [
+    {
+      "id": "CN117143128B",
+      "pub_number": "CN117143128B",
+      "family_id": "CN117143128B",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "B–O–N 다환 융합 코어 (금속 착물 아님)",
+      "legal_status": "Active (등록·존속)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2023-08-30",
+      "pub_date": "2023-12-01",
+      "grant_date": "2026-06-30",
+      "expiry_est": "2043-08-30",
+      "title_ko": "페놀옥시–붕소·질소 구조 기반 유기 화합물 및 그 응용",
+      "title_en": "Organic compound based on phenol oxygen-boron nitrogen structure and application thereof",
+      "summary_ko": "강성 다환 방향족 붕소·질소 골격을 구축한 페놀옥시–붕소·질소 구조 유기 화합물과 이를 적용한 유기전계발광소자. 고발광효율·협대역 발광·고안정성을 나타낸다. 청구항 1은 통식 (1) 또는 (2) (B 2개·N 2개·O 2개 함유 다환 융합 코어).",
+      "markush_image": "CN117143128B_markush.png",
+      "markush_source": "Patsnap Eureka 공개 초록 도면 Figure CN117143128B_ABST (1000×517 PNG) — 원본 그대로. Google Patents CN117143128B 청구항 1 도면 칸은 patent-image-not-available(이미지 미제공) · pdfLink 없음. 두 도식 (1)·(2)가 한 장에 함께 표시됨.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN117143128B/en",
+        "gp_zh": "https://patents.google.com/patent/CN117143128B/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN117143128B"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "Y1, Y2",
+          "abbr": "bond, O, CO, SO2, S, NRa, BRb, CRcRd, SiReRf",
+          "note": "Ra~Rf는 인접 R1~R4와 연결/비연결 → 고리 형성 가능"
+        },
+        {
+          "key": "Ra–Rf",
+          "abbr": "H, D, C1-36 alkyl, C1-36 alkoxy, C3-36 Cyalkyl, C1-36 ether, C5-60 heteroaryl, C4-60 aryl, C4-60 aryloxy, C4-30 arylamino",
+          "note": "sub./unsub. · 각각 독립 · 조합 가능 · 인접 2개 치환기 → 고리 융합 가능"
+        },
+        {
+          "key": "R1–R10",
+          "abbr": "H, D, halogen, carbonyl, CO2H, NO2, CN, silyl, amino; sub./unsub. C1-36 alkyl, C1-36 alkoxy, C3-36 Cyalkyl, C1-20 S-alkoxy, C1-36 ether, C5-60 heteroaryl, C4-60 aryl, C4-60 aryloxy, C4-30 arylamino, C4-30 heteroarylamino",
+          "note": "각각 독립 · 조합 가능 · 인접 2개 치환기 → 고리 융합 가능"
+        },
+        {
+          "key": "치환 수",
+          "abbr": "각 R = 1개 ~ 최대 허용 수",
+          "note": ""
+        },
+        {
+          "key": "인접 R",
+          "abbr": "인접 R1–R10끼리 비연결 또는 단일결합 연결",
+          "note": ""
+        },
+        {
+          "key": "식별",
+          "abbr": "식(1) = R1–R5 + Y1, Y2 · 식(2) = R6–R10",
+          "note": ""
+        },
+        {
+          "key": "약어",
+          "abbr": "sub. = 치환 가능 · unsub. = 미치환 · Cyalkyl = 고리형 알킬 · S-alkoxy = 티오알콕시",
+          "note": ""
+        }
+      ],
+      "family_diff_note": "CN117143128A → CN117143128B (동일 출원). 청구항 1은 A·B 문구 일치(전각 괄호 표기 차이만) → 범위 동질. 해외 패밀리 없음(Worldwide applications 2023 CN 단독).",
+      "notes": "원문 표기 주의: thioalkoxy가 원문상 C_l~C20으로 인쇄 → C1-20로 해석. 청구항 1(독립항)만 정리. 청구항 3의 대표 화합물(BON1~BON196) 목록 도면은 Google Patents 이미지 미제공으로 제외. 권리상태 2026-12-23 10:03 KST 확인. 기완결 샘플(facts.md) 재사용 — 재조회 안 함.",
+      "title_original_lang": "ko(번역)",
+      "app_no": "CN202311108710.1",
+      "priority_date": "2023-08-30",
+      "pub_number_a": "CN117143128A",
+      "claim_count": 6,
+      "independent_claims": [
+        1,
+        4,
+        5
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        6
+      ],
+      "legal_events": [
+        {
+          "date": "2023-12-01",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2024-03-22",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        },
+        {
+          "date": "2026-06-30",
+          "code": "GR01",
+          "title": "Patent grant"
+        }
+      ],
+      "family": "CN117143128A → CN117143128B (동일 출원) · 해외 패밀리 없음",
+      "checked_at": "2026-12-23 10:03 KST",
+      "source": " (기완결 샘플)",
+      "original_research": "sample",
+      "batch": "batch1",
+      "pub_kind": "B",
+      "status_group": "granted",
+      "status_badge": "등록·존속",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN117143128B_markush.png",
+      "image_source_path": "CN117143128B_markush.png",
+      "image_code": "Eureka",
+      "caption": "Figure CN117143128B_ABST · 공개 초록 도면 원본 · 통식 (1)/(2)",
+      "applicant_short": "홍우",
+      "priority": 0,
+      "notices": []
+    },
+    {
+      "id": "CN117050101B",
+      "pub_number": "CN117050101B",
+      "family_id": "CN117050101A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "B–N 융합 코어 + 반공액 6원 spiro 고리 (청색 협대역 도펀트)",
+      "legal_status": "Active (등록·존속)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2023-07-05",
+      "pub_date": "2023-11-14",
+      "grant_date": "2026-11-06",
+      "expiry_est": "2043-07-05",
+      "title_ko": "축합 복소환 화합물 및 이를 포함하는 유기 전계발광 소자",
+      "title_en": "Condensed heterocyclic compound and organic electroluminescent device comprising same",
+      "summary_ko": "붕소–질소(BN) 골격 분자에 반공액 6원 spiro 고리를 도입한 축합 복소환 화합물과 이를 포함하는 유기전계발광소자. 청색 발광을 유지하면서 입체장애 기의 안정성을 높여 소자 수명을 늘리고, B 원자 대위(para)의 O·S·N 헤테로원자로 발광 반치폭(FWHM)을 좁힌다.",
+      "markush_image": "CN117050101B_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN117050101A 원문 PDF(CNIPA 발행, Google Patents 호스팅)의 통식 (2) 도면(p.2 청구항 2 / p.19 [0017], 317×331 PNG) 원본 그대로 발췌. Google Patents CN117050101B 도면 없음(img 0개, patent-image-not-available 109곳). Patsnap Eureka CN117050101B 공개 초록 도면은 소자 적층 개략도(1~10층, 1000×671)라 마쿠시가 아님 → CN117050101B_abstract_eureka.png에 별도 보존. 등록 B 공보의 청구항 1 도면 원본은 미제공(Google Patents·Eureka 모두).",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN117050101B/en",
+        "gp_zh": "https://patents.google.com/patent/CN117050101B/zh",
+        "image_source": "https://patents.google.com/patent/CN117050101A/en"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "골격",
+          "abbr": "통식 (2) — B–N 다환 코어 + 반공액 6원 spiro 고리",
+          "note": "B 청구항 1 (독립항). X·Y 헤테로원자"
+        },
+        {
+          "key": "X",
+          "abbr": "O, S",
+          "note": ""
+        },
+        {
+          "key": "Y",
+          "abbr": "O, S, NR11",
+          "note": "R11 = phenyl, tert-butylphenyl (아래 R11 행)"
+        },
+        {
+          "key": "R1, R2",
+          "abbr": "unsubstituted phenyl + 구조 3종 (원문 구조식 도면 미제공)",
+          "note": "공개 A 공보 기준 참고 후보 (등록 B 원문 도면 미확정). B 원문: 미치환 페닐 + 3개 구조식. Google Patents에 그 3개 구조식 도면 미제공 → 판독 불가. 참고 후보(공개 A 공보의 '더욱 바람직한 기' 3종): 3-tert-butylphenyl, 4-tert-butylphenyl, 3,5-di-tert-butylphenyl — B 원문 도면으로 확정된 것은 아님."
+        },
+        {
+          "key": "R3",
+          "abbr": "H, Me, t-Bu, t-BuPh, biphenyl, Ph, naphthyl, adamantyl, cyclopentyl, TMS, TPS, carbazolyl, diphenylamino, t-Bu-diphenylamino",
+          "note": "원문 14종 목록 그대로"
+        },
+        {
+          "key": "R11",
+          "abbr": "Ph, t-BuPh",
+          "note": "phenyl 또는 tert-butylphenyl"
+        },
+        {
+          "key": "약어",
+          "abbr": "Me = 메틸 · t-Bu = tert-부틸 · Ph = 페닐 · TMS = 트리메틸실릴 · TPS = 트리페닐실릴",
+          "note": ""
+        }
+      ],
+      "family_diff_note": "CN117050101A → CN117050101B (동일 출원, 해외 패밀리 없음). A 청구항 1 = 통식 (1)의 광범위 정의(X·Y·Z, R1~R4, R11, R21~R23, R31~R33, m·n·p, 8항). B 청구항 1 = 통식 (2)로 축소(X·Y, R1·R2는 미치환 페닐+구조 3종, R3는 14종 목록, R11은 페닐·tert-부틸페닐; 5항). B 청구항 2는 구체 구조 목록(도면 미제공). A→B 청구항 1 통식 자체가 (1)→(2)로 변경·축소됨. B 통식 (2) 도면은 미제공이라 A 통식 (2) 도면과 픽셀 동일 여부는 확정 불가(문구상 동일 골격).",
+      "notes": "Google Patents CN117050101B EN/ZH 라이브 조회 2026-12-23 10:43 KST · 법적 이벤트 PB01 2023-11-14 → SE01 2023-12-01 → GR01 2026-11-06 · 현 상태 Active · 예상 만료 2043-07-05. 발명자 3명. A 공보 PDF 44쪽(청구항서 15쪽·명세서 27쪽·도면 1쪽). B 청구항 3~5는 유기전계발광소자(독립 3).",
+      "title_original_lang": "zh(번역)",
+      "app_no": "CN202310820815.3",
+      "priority_date": "2023-07-05",
+      "pub_number_a": "CN117050101A",
+      "claim_count": 5,
+      "independent_claims": [
+        1,
+        2,
+        3
+      ],
+      "dependent_claims": [
+        4,
+        5
+      ],
+      "inventor_count": 3,
+      "legal_events": [
+        {
+          "date": "2023-11-14",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2023-12-01",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        },
+        {
+          "date": "2026-11-06",
+          "code": "GR01",
+          "title": "Patent grant"
+        }
+      ],
+      "family": "CN117050101A → CN117050101B (동일 출원) · 해외 패밀리 없음 (Worldwide applications 2023 CN)",
+      "abstract_figure_eureka": "CN117050101B_abstract_eureka.png",
+      "checked_at": "2026-12-23 10:46 KST",
+      "source": "Google Patents CN117050101B EN/ZH live + Patsnap Eureka CN117050101B + CNIPA 공개공보 CN117050101A PDF(Google Patents 호스팅)",
+      "original_research": "new",
+      "batch": "batch1",
+      "pub_kind": "B",
+      "status_group": "granted",
+      "status_badge": "등록·존속",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN117050101B_markush.png",
+      "image_source_path": "CN117050101B_markush.png",
+      "image_code": "A공보",
+      "caption": "등록 B의 도면이 아닌 공개 A 공보 도면 · CN117050101A PDF 통식 (2) 원본 발췌 (B 도면 미제공)",
+      "applicant_short": "홍우",
+      "priority": 0,
+      "notices": [
+        {
+          "code": "a_substitute",
+          "tone": "warn",
+          "title": "도면 고지 · 등록 B의 도면이 아닌 공개 A 공보 도면",
+          "body": "이 카드의 마쿠시 도면은 등록 B 공보(CN117050101B)의 도면이 아니라 공개 A 공보(CN117050101A) 원문 PDF에서 원본 그대로 발췌한 도면입니다. 등록 B 공보의 청구항 도면은 Google Patents·Patsnap Eureka 모두 미제공입니다."
+        },
+        {
+          "code": "r1r2_candidate",
+          "tone": "warn",
+          "title": "청구항 1 R1·R2 고지 · 공개 A 공보 기준 참고 후보 (등록 B 원문 도면 미확정)",
+          "body": "등록 B 청구항 1의 R1·R2 구조 3종은 공개 A 공보 기준 참고 후보(등록 B 원문 도면 미확정)입니다. 등록 B 원문은 '미치환 페닐 + 구조 3종'으로 기재되어 있으나 원문 도면이 미제공되어 3개 구조식을 확정할 수 없습니다. 공개 A 공보의 '더욱 바람직한 기' 3종(3-tert-butylphenyl, 4-tert-butylphenyl, 3,5-di-tert-butylphenyl)을 참고 후보로만 표시합니다."
+        }
+      ]
+    },
+    {
+      "id": "CN117209517B",
+      "pub_number": "CN117209517B",
+      "family_id": "CN117209517B",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "B–N 강성 평면 코어 + 코어 밖 R13·R14 입체장애 기",
+      "legal_status": "Active (등록·존속)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2023-01-30",
+      "pub_date": "2023-12-12",
+      "grant_date": "2026-11-06",
+      "expiry_est": "2043-01-30",
+      "title_ko": "축합 복소환 화합물 및 그 응용, 그리고 그 화합물을 포함하는 유기 전계발광 소자",
+      "title_en": "Condensed heterocyclic compound, application thereof and organic electroluminescent device containing same",
+      "summary_ko": "원 안의 구조가 강성 평면 코어(B–N 다환)를 이루는 축합 복소환 화합물과 그 응용, 이를 포함하는 유기전계발광소자. 코어 밖 R13·R14기가 분자간 π-π 응집·엑시플렉스 생성을 억제해 고효율·좁은 반치폭(FWHM)·긴 수명을 달성한다.",
+      "markush_image": "CN117209517B_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN117209517A 원문 PDF(CNIPA 발행, Google Patents 호스팅) 청구항 1의 통식 (1)/(2) 도면(p.2, 698×292 PNG) 원본 그대로 발췌. Google Patents CN117209517B 도면 없음(patent-image-not-available). Patsnap Eureka CN117209517B 공개 초록 도면은 코어 개념도(자국어 라벨 포함, 1000×493)라 마쿠시가 아님 → CN117209517B_abstract_eureka.png에 별도 보존. 등록 B 공보 청구항 1은 구체 화합물 구조 목록 — 그 구조식 도면은 Google Patents·Eureka 모두 미제공.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN117209517B/en",
+        "gp_zh": "https://patents.google.com/patent/CN117209517B/zh",
+        "image_source": "https://patents.google.com/patent/CN117209517A/en"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "청구항 1 (B)",
+          "abbr": "구체 화합물 구조 목록 (마쿠시 일반식 아님)",
+          "note": "등록 B 청구항 1은 '하기 구조 중에서 선택' — 특정 화합물 구조식 나열. 구조식 도면 미제공으로 화합물 수·구조 판독 불가. 치환기 일반식 정의 없음."
+        },
+        {
+          "key": "참고 · A 청구 1",
+          "abbr": "통식 (1) 또는 (2) — Y = NR21, O, S, Se",
+          "note": "공개 A 공보 청구항 1(일반식) 정의 — B에서 구조 목록으로 축소됨. 카드 도면은 A 공보 통식."
+        },
+        {
+          "key": "R1~R12 (A)",
+          "abbr": "H, D, CN, halogen; sub./unsub. C1-50 alkyl, C2-20 alkenyl, C2-20 alkynyl, C3-50 Cyalkyl, C1-50 alkoxy, C1-50 aryloxy, C1-30 silyl, C6-50 aryl, C2-50 heteroaryl, C6-50 arylamino, C1-30 alkylamino, C6-50 arylsilyl",
+          "note": "A 청구항 1 · 인접 R1~R12 서로 결합해 포화/불포화 고리 형성 가능"
+        },
+        {
+          "key": "R13, R14 (A)",
+          "abbr": "H, D, substituted silyl, sub./unsub. C1-50 alkyl, C2-20 alkenyl, C2-20 alkynyl, C1-50 alkoxy, C1-20 fluoroalkyl, C1-20 fluoroalkoxy, C3-50 Cyalkyl, C6-50 aryl, C5-40 heteroaryl",
+          "note": "A 청구항 1 · R13과 R14가 서로 결합해 고리 형성 가능 (코어 밖 입체장애 기)"
+        },
+        {
+          "key": "R21 (A)",
+          "abbr": "sub./unsub. C1-50 alkyl, C2-20 alkenyl, C3-50 Cyalkyl, C1-30 silyl, C1-20 fluoroalkyl, C6-50 aryl, C2-50 heteroaryl, C6-50 arylamino",
+          "note": "A 청구항 1 · 인접 기와 결합해 고리 형성 가능"
+        },
+        {
+          "key": "약어",
+          "abbr": "sub. = 치환 가능 · unsub. = 미치환 · Cyalkyl = 고리형 알킬 · fluoroalkyl = 불소 치환 알킬 · fluoroalkoxy = 불소 치환 알콕시",
+          "note": ""
+        }
+      ],
+      "family_diff_note": "CN117209517A → CN117209517B (동일 출원, 해외 패밀리 없음). A 청구항 1 = 통식 (1)/(2) 일반식(Y = NR21, O, S, Se; R1~R12, R13·R14, R21 광범위; 10항). B 청구항 1 = 구체 화합물 구조 목록으로 대폭 축소(4항; B 청구항 2~4는 소자). B에는 일반식 치환기 정의가 없어 축약표는 A 청구항 1 기준 참고값으로 병기함.",
+      "notes": "Google Patents CN117209517B EN/ZH 라이브 조회 2026-12-23 10:43 KST · 법적 이벤트 PB01 2023-12-12 → SE01 2023-12-29 → GR01 2026-11-06 · 현 상태 Active · 예상 만료 2043-01-30. 발명자 4명. A 공보 PDF 37쪽(청구항서 11쪽·명세서 24쪽·도면 1쪽). 같은 출원일(2023-01-30)의 별개 출원 CN117263964B가 있음(별도 카드).",
+      "title_original_lang": "zh(번역)",
+      "app_no": "CN202310093341.7",
+      "priority_date": "2023-01-30",
+      "pub_number_a": "CN117209517A",
+      "claim_count": 4,
+      "independent_claims": [
+        1,
+        2
+      ],
+      "dependent_claims": [
+        3,
+        4
+      ],
+      "inventor_count": 4,
+      "legal_events": [
+        {
+          "date": "2023-12-12",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2023-12-29",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        },
+        {
+          "date": "2026-11-06",
+          "code": "GR01",
+          "title": "Patent grant"
+        }
+      ],
+      "family": "CN117209517A → CN117209517B (동일 출원) · 해외 패밀리 없음",
+      "abstract_figure_eureka": "CN117209517B_abstract_eureka.png",
+      "checked_at": "2026-12-23 10:46 KST",
+      "source": "Google Patents CN117209517B EN/ZH live + Patsnap Eureka CN117209517B + CNIPA 공개공보 CN117209517A PDF(Google Patents 호스팅)",
+      "original_research": "new",
+      "batch": "batch1",
+      "pub_kind": "B",
+      "status_group": "granted",
+      "status_badge": "등록·존속",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN117209517B_markush.png",
+      "image_source_path": "CN117209517B_markush.png",
+      "image_code": "A공보",
+      "caption": "등록 B의 도면이 아닌 공개 A 공보 도면 · CN117209517A PDF 통식 (1)/(2) 원본 발췌 (B 도면 미제공)",
+      "applicant_short": "홍우",
+      "priority": 0,
+      "notices": [
+        {
+          "code": "a_substitute",
+          "tone": "warn",
+          "title": "도면 고지 · 등록 B의 도면이 아닌 공개 A 공보 도면",
+          "body": "이 카드의 마쿠시 도면은 등록 B 공보(CN117209517B)의 도면이 아니라 공개 A 공보(CN117209517A) 원문 PDF에서 원본 그대로 발췌한 도면입니다. 등록 B 공보의 청구항 도면은 Google Patents·Patsnap Eureka 모두 미제공입니다."
+        },
+        {
+          "code": "a_basis_abbrev",
+          "tone": "info",
+          "title": "치환기 축약표 기준 · 공개 A 공보 청구항 1 참고값",
+          "body": "등록 B 청구항 1은 구체 화합물 구조 목록(일반식 아님)이며 구조식 도면도 미제공입니다. 아래 치환기 축약표는 공개 A 공보(CN117209517A) 청구항 1의 일반식 정의를 참고값으로 병기한 것입니다."
+        }
+      ]
+    },
+    {
+      "id": "CN117263964B",
+      "pub_number": "CN117263964B",
+      "family_id": "CN117263964B",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "B–N 강성 평면 코어 + R13·R14 결합 고리 (B에서 한정된 환 구조)",
+      "legal_status": "Active (등록·존속)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2023-01-30",
+      "pub_date": "2023-12-22",
+      "grant_date": "2026-11-24",
+      "expiry_est": "2043-01-30",
+      "title_ko": "축합 복소환 화합물 및 그 응용, 그리고 그 화합물을 포함하는 유기 전계발광 소자",
+      "title_en": "Condensed heterocyclic compound, application thereof and organic electroluminescent device containing same",
+      "summary_ko": "원 안의 구조가 강성 평면 코어(B–N 다환)를 이루는 축합 복소환 화합물과 그 응용, 이를 포함하는 유기전계발광소자. 코어 밖 R13·R14기가 분자간 π-π 응집·엑시플렉스 생성을 억제해 고효율·협대역 발광·긴 수명을 높인다. 등록 B 청구항 1은 Y를 NR21 또는 O로, R13·R14가 서로 결합해 고리 (2-1) 또는 (2-2)를 이루는 것으로 한정.",
+      "markush_image": "CN117263964B_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN117263964A 원문 PDF(CNIPA 발행, Google Patents 호스팅) 청구항 1의 통식 (1) 도면(p.2, 256×252 PNG) 원본 그대로 발췌. Google Patents CN117263964B 도면 없음(patent-image-not-available). Patsnap Eureka CN117263964B 공개 초록 도면은 코어 개념도(자국어 라벨 포함, 1000×455)라 마쿠시가 아님 → CN117263964B_abstract_eureka.png에 별도 보존. B 청구항 1이 새로 참조하는 고리 식 (2-1)/(2-2) 및 제외 화합물 구조식 도면은 Google Patents·Eureka 모두 미제공. B 청구항 1 통식 (1) 도면은 미제공이라 A 통식 (1) 도면과 픽셀 동일 여부는 확정 불가(문구상 같은 골격).",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN117263964B/en",
+        "gp_zh": "https://patents.google.com/patent/CN117263964B/zh",
+        "image_source": "https://patents.google.com/patent/CN117263964A/en"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "골격",
+          "abbr": "통식 (1) — B–N 강성 평면 코어",
+          "note": "B 청구항 1 (독립항)"
+        },
+        {
+          "key": "Y",
+          "abbr": "NR21 또는 O",
+          "note": "A에서는 O·S·Se까지 포함했으나 B에서 NR21·O로 축소"
+        },
+        {
+          "key": "R1~R12",
+          "abbr": "H, D, halogen, C1-50 alkyl, C3-50 Cyalkyl, C6-50 aryl, C2-50 heteroaryl, C6-50 arylamino",
+          "note": "각각 독립. B에서 7종 범위로 축소(A에는 alkenyl·alkynyl·alkoxy·aryloxy·silyl·alkylamino·arylsilyl 등 포함)"
+        },
+        {
+          "key": "R13 + R14",
+          "abbr": "서로 결합해 고리 식 (2-1) 또는 (2-2) 형성",
+          "note": "B 신규 한정 — 고리 도면 미제공(구조 판독 불가). A 청구항 1에서는 R13·R14가 각각 독립 치환기(H, D, silyl, C1-50 alkyl, C2-20 alkenyl·alkynyl, C1-50 alkoxy, C1-20 fluoroalkyl·fluoroalkoxy, C3-50 Cyalkyl, C6-50 aryl, C5-40 heteroaryl)였고 서로 결합해 고리 형성 가능"
+        },
+        {
+          "key": "R31~R38",
+          "abbr": "H, D, halogen, C1-50 alkyl, C3-50 Cyalkyl, C6-50 aryl, C5-50 1-valent heterocyclyl",
+          "note": "B 신규(core 외 고리 (2-1)/(2-2)의 치환기)"
+        },
+        {
+          "key": "R21",
+          "abbr": "C1-50 alkyl, C3-50 Cyalkyl, C6-50 aryl, C2-50 heteroaryl, C6-50 arylamino",
+          "note": "B에서 5종 범위로 축소(A에는 alkenyl·silyl·fluoroalkyl 등 포함)"
+        },
+        {
+          "key": "제외(proviso)",
+          "abbr": "특정 화합물 1종 제외 — '상기 축합 복소환 화합물은 다음 화합물이 아님'",
+          "note": "제외 구조식 도면 미제공 → 판독 불가"
+        },
+        {
+          "key": "약어",
+          "abbr": "Cyalkyl = 고리형 알킬 · heterocyclyl = 1가 헤테로환 기 · arylamino = 아릴아미노",
+          "note": ""
+        }
+      ],
+      "family_diff_note": "CN117263964A → CN117263964B (동일 출원, 해외 패밀리 없음). A 청구항 1 = 통식 (1) 광범위 정의(Y = NR21, O, S, Se; R1~R12 광범위, R13·R14 개별 치환기, R21 광범위; 10항). B 청구항 1 = 통식 (1)로 대폭 축소(Y = NR21·O; R1~R12 7종; R13·R14가 서로 결합해 (2-1)/(2-2) 고리; R31~R38 정의 추가; R21 5종; 제외 화합물 조건 추가; 7항). B 신규 도면 (2-1)/(2-2)·제외 화합물은 미제공.",
+      "notes": "Google Patents CN117263964B EN/ZH 라이브 조회 2026-12-23 10:43 KST · 법적 이벤트 PB01 2023-12-22 → SE01 2024-01-09 → GR01 2026-11-24 · 현 상태 Active · 예상 만료 2043-01-30. 발명자 4명. A 공보 PDF 44쪽(청구항서 14쪽·명세서 28쪽·도면 1쪽). 같은 출원일(2023-01-30)의 별개 출원 CN117209517B(별도 카드)와 서로 'Similar Documents'로 상호 인용됨.",
+      "title_original_lang": "zh(번역)",
+      "app_no": "CN202310099414.3",
+      "priority_date": "2023-01-30",
+      "pub_number_a": "CN117263964A",
+      "claim_count": 7,
+      "independent_claims": [
+        1,
+        4,
+        5
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "inventor_count": 4,
+      "legal_events": [
+        {
+          "date": "2023-12-22",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2024-01-09",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        },
+        {
+          "date": "2026-11-24",
+          "code": "GR01",
+          "title": "Patent grant"
+        }
+      ],
+      "family": "CN117263964A → CN117263964B (동일 출원) · 해외 패밀리 없음",
+      "abstract_figure_eureka": "CN117263964B_abstract_eureka.png",
+      "checked_at": "2026-12-23 10:46 KST",
+      "source": "Google Patents CN117263964B EN/ZH live + Patsnap Eureka CN117263964B + CNIPA 공개공보 CN117263964A PDF(Google Patents 호스팅)",
+      "original_research": "new",
+      "batch": "batch1",
+      "pub_kind": "B",
+      "status_group": "granted",
+      "status_badge": "등록·존속",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN117263964B_markush.png",
+      "image_source_path": "CN117263964B_markush.png",
+      "image_code": "A공보",
+      "caption": "등록 B의 도면이 아닌 공개 A 공보 도면 · CN117263964A PDF 통식 (1) 원본 발췌 (B 도면 미제공)",
+      "applicant_short": "홍우",
+      "priority": 0,
+      "notices": [
+        {
+          "code": "a_substitute",
+          "tone": "warn",
+          "title": "도면 고지 · 등록 B의 도면이 아닌 공개 A 공보 도면",
+          "body": "이 카드의 마쿠시 도면은 등록 B 공보(CN117263964B)의 도면이 아니라 공개 A 공보(CN117263964A) 원문 PDF에서 원본 그대로 발췌한 도면입니다. 등록 B 공보의 청구항 도면은 Google Patents·Patsnap Eureka 모두 미제공입니다."
+        },
+        {
+          "code": "b_new_rings_missing",
+          "tone": "info",
+          "title": "등록 B 신규 도면 미제공",
+          "body": "등록 B 청구항 1이 새로 참조하는 고리 식 (2-1)/(2-2) 및 제외 화합물 구조식 도면은 Google Patents·Patsnap Eureka 모두 미제공이라 판독할 수 없습니다. 카드의 도면은 공개 A 공보(CN117263964A)의 통식 (1) 원본 발췌입니다."
+        }
+      ]
+    },
+    {
+      "id": "CN115873025A",
+      "pub_number": "CN115873025A",
+      "family_id": "CN115873025A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "청구항 1: 일반식 1(B·N 함유 카바졸 융합 다환, Y 가교)과 일반식 2(X 가교 융합환)가 * 위치로 결합한 조합 구조. 금속 없음.",
+      "legal_status": "Pending (Google Patents 표기: 출원공개·실질심사 대기 추정, 법적 결론 아님)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2021-09-27",
+      "priority_date": "2021-09-27",
+      "pub_date": "2023-03-31",
+      "grant_date": "",
+      "expiry_est": "",
+      "app_no": "CN202111135659.4",
+      "pub_number_a": "CN115873025A",
+      "title_ko": "축합 헤테로고리 화합물, 그 응용 및 이를 포함하는 유기 전계발광 소자",
+      "title_en": "A kind of condensed heterocyclic compound and its application and organic electroluminescent device comprising the compound",
+      "summary_ko": "카바졸이 융합된 붕소·질소 골격(일반식 1)에 아크리딘·크산텐 계열 융합 단위(일반식 2)가 결합한 조합 구조의 화합물이다. 발광층 게스트로 쓰여 좁은 반치폭, 열활성 지연형광, 낮은 구동전압, 높은 효율과 수명을 내세운다.",
+      "markush_image": "CN115873025A_markush.png",
+      "markush_source": "Google Patents EN 페이지 청구항 1 일반식 도면 FDA0003281920840000011.png(1000x404 PNG) 원본 그대로 저장. 초록 도면(소자 층 구조 10층, 1000x671)은 CN115873025A_abstract_fig.png로 별도 원본 저장. Patsnap Eureka 페이지에는 도면이 없었음.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN115873025A/en",
+        "gp_zh": "https://patents.google.com/patent/CN115873025A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN115873025A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "Y",
+          "abbr": "단일 결합, CR21R22, O, S, NR23",
+          "note": "일반식 1의 가교"
+        },
+        {
+          "key": "X",
+          "abbr": "결합 없음, 단일 결합, CR24R25, O, S, NR26",
+          "note": "일반식 2의 가교; *는 일반식 1의 벤젠 고리 탄소와의 결합 위치"
+        },
+        {
+          "key": "R1~R26",
+          "abbr": "H, D, halogen, CN, NO2, silyl, C1-50 alkyl, C1-20 alkenyl, C1-20 alkynyl, C1-50 alkoxy, C1-20 fluoroalkyl, C1-20 fluoroalkoxy, C3-50 Cyalkyl, C6-50 aryl, C5-50 heterocyclyl",
+          "note": "sub./unsub. (silyl은 치환형) · 인접 2개 치환기 → 고리 융합 가능"
+        }
+      ],
+      "claim_count": 9,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "legal_events": [
+        {
+          "date": "2021-09-27",
+          "code": "",
+          "title": "Application filed"
+        },
+        {
+          "date": "2021-09-27",
+          "code": "",
+          "title": "Priority to CN202111135659.4"
+        },
+        {
+          "date": "2023-03-31",
+          "code": "",
+          "title": "Publication of CN115873025A"
+        },
+        {
+          "date": "",
+          "code": "",
+          "title": "Legal status: Pending (Google Patents)"
+        }
+      ],
+      "family": "CN 단독 출원. Google Patents 우선권·패밀리 표시에 해외 출원 없음(조회 시점 기준).",
+      "family_diff_note": "해당 없음(단독 공보). 같은 날짜 쌍둥이 없음.",
+      "notes": "청구항 6·7(소자)은 화합물 청구항을 인용하는 형식이라 독립항은 1항만으로 정리. 소자 청구항 7은 1~6항 인용. 영문 청구항 일부에 중국어 원문이 병기된 기계번역 상태(원문 그대로 둠). 구체 치환기 목록(청구항 4)은 정리 대상에서 제외.",
+      "checked_at": "2026-12-23 10:57 KST",
+      "source": "Google Patents EN/ZH live + Patsnap Eureka live",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch2",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN115873025A_markush.png",
+      "image_source_path": "CN115873025A_markush.png",
+      "image_code": "Eureka",
+      "caption": "Google Patents 청구항 1 일반식 도면 FDA0003281920840000011 원본",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN117105960A",
+      "pub_number": "CN117105960A",
+      "family_id": "CN117105960A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "초록·청구항 1 도면 기준 붕소·질소 골격에 스파이로(Z = C 또는 Si) 도입. 공개공보 PDF 청구항 1 일반식 (1)에서 B-N 다환 골격 확인(MR-TADF / 붕소).",
+      "legal_status": "Pending (Google Patents 표기: 출원공개·실질심사 대기 추정, 법적 결론 아님)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2023-07-07",
+      "priority_date": "2023-07-07",
+      "pub_date": "2023-11-24",
+      "grant_date": "",
+      "expiry_est": "",
+      "app_no": "CN202310828255.6",
+      "pub_number_a": "CN117105960A",
+      "title_ko": "융합 헤테로고리 화합물 및 이를 포함하는 유기 전계발광 소자",
+      "title_en": "A fused heterocyclic compound and an organic electroluminescent device containing the compound",
+      "summary_ko": "붕소·질소 구조 분자에 반공액(6원 고리) 스파이로 구조를 도입해 입체 장애기의 안정성을 높이고 청색 발광을 유지하면서 소자 수명을 늘리는 융합 헤테로고리 화합물이다. 청구항 1은 X, Y, Z(C 또는 Si)를 포함하는 일반식 1로 정의된다.",
+      "markush_image": "CN117105960A_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN117105960A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(231×379 PNG) 원본 그대로 발췌 — 청구항 1 일반식 (1) — X, Y, Z, R1~R4, R11~R13, R21~R23, R31~R33, m·n·p. Google Patents 청구항 1 도면 칸은 patent-image-not-available(이미지 미제공)이고 Patsnap Eureka에 도면 없음. 청구항 2의 일반식 (2) 도면은 청구항 1 범위 밖이라 제외.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN117105960A/en",
+        "gp_zh": "https://patents.google.com/patent/CN117105960A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN117105960A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "X",
+          "abbr": "O, S, CR11R12, NR13",
+          "note": ""
+        },
+        {
+          "key": "Y",
+          "abbr": "O, S, CR21R22, NR23, 단일 결합",
+          "note": ""
+        },
+        {
+          "key": "Z",
+          "abbr": "C 또는 Si",
+          "note": ""
+        },
+        {
+          "key": "R1, R2, R11, R12, R13, R21, R22, R23, R31~R33",
+          "abbr": "C1-50 alkyl, C1-50 alkoxy, C6-50 aryl, C2-50 heteroaryl",
+          "note": "sub./unsub. · m, n, p = 0~4 · R13은 인접 페닐과 고리 형성 가능"
+        },
+        {
+          "key": "R3, R4",
+          "abbr": "H, halogen, C1-50 alkyl, C1-50 alkoxy, C6-50 aryl, C2-50 heteroaryl, C1-30 alkylsilyl, C5-30 arylsilyl",
+          "note": "sub./unsub."
+        }
+      ],
+      "claim_count": 8,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "legal_events": [
+        {
+          "date": "2023-07-07",
+          "code": "",
+          "title": "Application filed"
+        },
+        {
+          "date": "2023-07-07",
+          "code": "",
+          "title": "Priority to CN202310828255.6"
+        },
+        {
+          "date": "2023-11-24",
+          "code": "",
+          "title": "Publication of CN117105960A"
+        },
+        {
+          "date": "",
+          "code": "",
+          "title": "Legal status: Pending (Google Patents)"
+        }
+      ],
+      "family": "CN 단독 출원. Google Patents 우선권·패밀리 표시에 해외 출원 없음(조회 시점 기준).",
+      "family_diff_note": "해당 없음(단독 공보).",
+      "notes": "1차 산출 시점에는 Google Patents EN/ZH 청구항 1의 일반식이 \"patent-image-not-available\"로 이미지가 제공되지 않아 식 도면 확인 불가였음; 치환기 정의는 청구항 텍스트(기계번역) 기준. 도면이 없어 금속 없음·B/N 다환 골격 여부는 초록 문구로만 판단했으며 확정하려면 원문 PDF(patentimages) 확인이 필요하다(→ 2026-12-23 11:06 KST 보강에서 확인). 청구항 6~8은 소자 청구항(화합물 인용). 2026-12-23 11:06 KST 보강: 공개공보 CN117105960A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(청구항 1 일반식 (1) — X, Y, Z, R1~R4, R11~R13, R21~R23, R31~R33, m·n·p, 231×379 PNG)을 원본 그대로 발췌해 markush_image로 교체. 청구항 2의 일반식 (2) 도면은 청구항 1 범위 밖이라 제외.",
+      "checked_at": "2026-12-23 10:57 KST",
+      "source": "Google Patents EN/ZH live + Patsnap Eureka live",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch2",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN117105960A_markush.png",
+      "image_source_path": "CN117105960A_markush.png",
+      "image_code": "PDF",
+      "caption": "공개공보 CN117105960A 원문 PDF p.2 원본 발췌 · 청구항 1 일반식 (1) — X, Y, Z, R1~R4, R11~R13, R21~R23, R31~R33, m·n·p",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN118005667A",
+      "pub_number": "CN118005667A",
+      "family_id": "CN118005667A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "카바졸 유도체 기반 B/N 화합물(초록: B/N형 MR-TADF). 공개공보 PDF 청구항 1 통식 도면에서 카바졸·B·N 다환 골격 확인(R1~R5).",
+      "legal_status": "Pending (Google Patents 표기: 출원공개·실질심사 대기 추정, 법적 결론 아님)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2024-02-01",
+      "priority_date": "2024-02-01",
+      "pub_date": "2024-05-10",
+      "grant_date": "",
+      "expiry_est": "",
+      "app_no": "CN202410146514.1",
+      "pub_number_a": "CN118005667A",
+      "title_ko": "카바졸 유도체 기반 B/N 화합물 및 그 응용",
+      "title_en": "B/N compound prepared based on carbazole derivative and application thereof",
+      "summary_ko": "신규 카바졸 유도체 기반 B/N형 다중공명 열활성 지연형광(MR-TADF) 재료이다. 이를 쓴 OLED는 높은 외부양자효율과 좁은 발광 스펙트럼을 보인다고 한다. 청구항 1은 R1~R5만으로 정의되는 비교적 좁은 일반식이다.",
+      "markush_image": "CN118005667A_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN118005667A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(451×305 PNG) 원본 그대로 발췌 — 청구항 1 통식 구조 (R1~R5). Google Patents 청구항 1 도면 칸은 patent-image-not-available(이미지 미제공)이고 Patsnap Eureka 초록 도면은 소자 층 구조 개략도라 마쿠시가 아님 → CN118005667A_abstract_eureka.png에 별도 보존.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN118005667A/en",
+        "gp_zh": "https://patents.google.com/patent/CN118005667A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN118005667A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "R1, R2",
+          "abbr": "carbazolyl, diphenylamino",
+          "note": "sub./unsub."
+        },
+        {
+          "key": "R3, R4",
+          "abbr": "phenyl",
+          "note": "sub./unsub."
+        },
+        {
+          "key": "R5",
+          "abbr": "H, phenyl",
+          "note": "sub./unsub."
+        },
+        {
+          "key": "substituent(청구항 2·3)",
+          "abbr": "C1-6 alkyl (청구항 3: methyl, tert-butyl)",
+          "note": "종속항 정의"
+        }
+      ],
+      "claim_count": 7,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "legal_events": [
+        {
+          "date": "2024-02-01",
+          "code": "",
+          "title": "Application filed"
+        },
+        {
+          "date": "2024-02-01",
+          "code": "",
+          "title": "Priority to CN202410146514.1"
+        },
+        {
+          "date": "2024-05-10",
+          "code": "",
+          "title": "Publication of CN118005667A"
+        },
+        {
+          "date": "",
+          "code": "",
+          "title": "Legal status: Pending (Google Patents)"
+        }
+      ],
+      "family": "CN 단독 출원. Google Patents 우선권·패밀리 표시에 해외 출원 없음(조회 시점 기준).",
+      "family_diff_note": "해당 없음(단독 공보).",
+      "notes": "1차 산출 시점에는 Google Patents EN/ZH 청구항 1의 일반식이 \"patent-image-not-available\"로 이미지가 제공되지 않아 식 도면 확인 불가였음; 치환기 정의는 청구항 텍스트(기계번역) 기준. 치환기 일반식의 골격(코어 구조)은 1차 산출 시점에는 도면 없이 확정 불가였음(→ 11:06 KST PDF 도면으로 확인). 청구항 6·7은 소자 청구항. 2026-12-23 11:06 KST 보강: 공개공보 CN118005667A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(청구항 1 통식 구조 (R1~R5), 451×305 PNG)을 원본 그대로 발췌해 markush_image로 교체. 기존 Patsnap Eureka 초록 도면(소자 층 구조 개략도)은 CN118005667A_abstract_eureka.png로 분리 보존.",
+      "checked_at": "2026-12-23 10:57 KST",
+      "source": "Google Patents EN/ZH live + Patsnap Eureka live",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch2",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN118005667A_markush.png",
+      "image_source_path": "CN118005667A_markush.png",
+      "image_code": "PDF",
+      "caption": "공개공보 CN118005667A 원문 PDF p.2 원본 발췌 · 청구항 1 통식 구조 (R1~R5)",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN118239967A",
+      "pub_number": "CN118239967A",
+      "family_id": "CN118239967A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "아크리딘 단위와 카바졸이 융합된 B/N 다환 골격(일반식 1, 금속 없음).",
+      "legal_status": "Pending (Google Patents 표기: 출원공개·실질심사 대기 추정, 법적 결론 아님)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2024-03-14",
+      "priority_date": "2024-03-14",
+      "pub_date": "2024-06-25",
+      "grant_date": "",
+      "expiry_est": "",
+      "app_no": "CN202410292591.8",
+      "pub_number_a": "CN118239967A",
+      "title_ko": "신규 붕소·질소 화합물 및 이를 포함하는 유기 전계발광 소자",
+      "title_en": "Novel boron-nitrogen compound and organic electroluminescent device containing same",
+      "summary_ko": "아크리딘 단위를 도입해 스펙트럼을 좁히고 얕은 HOMO/LUMO 준위로 수명을 늘린 붕소·질소 화합물이다. 특히 스파이로 구조를 쓰는 점을 특징으로 한다. 청구항 1은 Ar1, Ar2, R1~R5로 정의된 일반식 1이다.",
+      "markush_image": "CN118239967A_markush.png",
+      "markush_source": "Patsnap Eureka 공개 초록 도면 00000001_0001.png(623x637 PNG) 원본 그대로 저장. 내용은 청구항 1의 일반식 1 구조식. Google Patents 도면 칸은 patent-image-not-available.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN118239967A/en",
+        "gp_zh": "https://patents.google.com/patent/CN118239967A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN118239967A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "Ar1, Ar2",
+          "abbr": "C6-50 aryl, C5-50 heteroaryl",
+          "note": "sub./unsub."
+        },
+        {
+          "key": "R1~R3",
+          "abbr": "H, F, C1-50 alkyl, C3-50 Cyalkyl, C6-50 aryl, C5-50 heterocyclyl, silyl",
+          "note": "sub./unsub."
+        },
+        {
+          "key": "R4, R5",
+          "abbr": "C1-50 alkyl, C6-50 aryl, C5-50 heterocyclyl",
+          "note": "sub./unsub. · R4와 R5가 결합 탄소와 함께 고리 형성 가능"
+        }
+      ],
+      "claim_count": 8,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "legal_events": [
+        {
+          "date": "2024-03-14",
+          "code": "",
+          "title": "Application filed"
+        },
+        {
+          "date": "2024-03-14",
+          "code": "",
+          "title": "Priority to CN202410292591.8"
+        },
+        {
+          "date": "2024-06-25",
+          "code": "",
+          "title": "Publication of CN118239967A"
+        },
+        {
+          "date": "",
+          "code": "",
+          "title": "Legal status: Pending (Google Patents)"
+        }
+      ],
+      "family": "CN 단독 출원. Google Patents 우선권·패밀리 표시에 해외 출원 없음(조회 시점 기준).",
+      "family_diff_note": "해당 없음(단독 공보).",
+      "notes": "청구항 1의 식은 Eureka 초록 도면(식 1)으로 확인했다. 청구항 6은 구체 구조 목록, 7·8은 소자 청구항.",
+      "checked_at": "2026-12-23 10:57 KST",
+      "source": "Google Patents EN/ZH live + Patsnap Eureka live",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch2",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN118239967A_markush.png",
+      "image_source_path": "CN118239967A_markush.png",
+      "image_code": "Eureka",
+      "caption": "Patsnap Eureka 공개 초록 도면 원본 · 청구항 1 일반식 1",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN118307572A",
+      "pub_number": "CN118307572A",
+      "family_id": "CN118307572A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "피라진 고리형 카바졸 유도체 기반 B/N 화합물(초록: B/N형 MR-TADF). 공개공보 PDF 청구항 1 통식 도면에서 B·N·피라진 축합 골격 확인.",
+      "legal_status": "Pending (Google Patents 표기: 출원공개·실질심사 대기 추정, 법적 결론 아님)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2024-04-10",
+      "priority_date": "2024-04-10",
+      "pub_date": "2024-07-09",
+      "grant_date": "",
+      "expiry_est": "",
+      "app_no": "CN202410431600.7",
+      "pub_number_a": "CN118307572A",
+      "title_ko": "피라진 고리형 카바졸 유도체 기반 B/N 화합물 및 그 응용",
+      "title_en": "B/N compound prepared based on pyrazine cyclocarbazole derivative and application thereof",
+      "summary_ko": "신규 피라진 고리형 카바졸 유도체에 기반한 B/N형 MR-TADF 재료이다. 이를 쓴 OLED는 높은 외부양자효율과 좁은 발광 스펙트럼을 보인다. 청구항 1은 R1~R7로 정의된 일반식이다.",
+      "markush_image": "CN118307572A_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN118307572A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(460×327 PNG) 원본 그대로 발췌 — 청구항 1 통식 구조 (R1~R7). Google Patents 청구항 1 도면 칸은 patent-image-not-available(이미지 미제공)이고 Patsnap Eureka 초록 도면은 소자 층 구조 개략도라 마쿠시가 아님 → CN118307572A_abstract_eureka.png에 별도 보존.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN118307572A/en",
+        "gp_zh": "https://patents.google.com/patent/CN118307572A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN118307572A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "R1, R6",
+          "abbr": "H, phenyl",
+          "note": "sub./unsub."
+        },
+        {
+          "key": "R2~R5",
+          "abbr": "alkyl, aryl",
+          "note": "sub./unsub. · 탄소수 범위는 청구항 1에 명시 없음"
+        },
+        {
+          "key": "R7",
+          "abbr": "H, phenyl",
+          "note": "sub./unsub."
+        },
+        {
+          "key": "substituent(청구항 2)",
+          "abbr": "D, C1-6 alkyl, C6-30 aryl, C3-30 heteroaryl",
+          "note": "종속항 정의"
+        }
+      ],
+      "claim_count": 7,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "legal_events": [
+        {
+          "date": "2024-04-10",
+          "code": "",
+          "title": "Application filed"
+        },
+        {
+          "date": "2024-04-10",
+          "code": "",
+          "title": "Priority to CN202410431600.7"
+        },
+        {
+          "date": "2024-07-09",
+          "code": "",
+          "title": "Publication of CN118307572A"
+        },
+        {
+          "date": "",
+          "code": "",
+          "title": "Legal status: Pending (Google Patents)"
+        }
+      ],
+      "family": "CN 단독 출원. Google Patents 우선권·패밀리 표시에 해외 출원 없음(조회 시점 기준).",
+      "family_diff_note": "해당 없음(단독 공보).",
+      "notes": "1차 산출 시점에는 Google Patents EN/ZH 청구항 1의 일반식이 \"patent-image-not-available\"로 이미지가 제공되지 않아 식 도면 확인 불가였음; 치환기 정의는 청구항 텍스트(기계번역) 기준. 코어 골격은 1차 산출 시점에는 도면 없이 확정 불가였음(→ 11:06 KST PDF 도면으로 확인). 청구항 6·7은 소자 청구항. 2026-12-23 11:06 KST 보강: 공개공보 CN118307572A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(청구항 1 통식 구조 (R1~R7), 460×327 PNG)을 원본 그대로 발췌해 markush_image로 교체. 기존 Patsnap Eureka 초록 도면(소자 층 구조 개략도)은 CN118307572A_abstract_eureka.png로 분리 보존.",
+      "checked_at": "2026-12-23 10:57 KST",
+      "source": "Google Patents EN/ZH live + Patsnap Eureka live",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch2",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN118307572A_markush.png",
+      "image_source_path": "CN118307572A_markush.png",
+      "image_code": "PDF",
+      "caption": "공개공보 CN118307572A 원문 PDF p.2 원본 발췌 · 청구항 1 통식 구조 (R1~R7)",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN118724933A",
+      "pub_number": "CN118724933A",
+      "family_id": "CN118724933A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "B/N 다환 골격에 티아디아졸을 도입한 적색 발광 화합물(초록). 공개공보 PDF 청구항 1 일반식 1·2에서 B-N 다환 골격 확인.",
+      "legal_status": "Pending (Google Patents 표기: 출원공개·실질심사 대기 추정, 법적 결론 아님)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2024-06-21",
+      "priority_date": "2024-06-21",
+      "pub_date": "2024-10-01",
+      "grant_date": "",
+      "expiry_est": "",
+      "app_no": "CN202410813700.6",
+      "pub_number_a": "CN118724933A",
+      "title_ko": "축합 헤테로고리 화합물 및 이를 포함하는 유기 전계발광 소자",
+      "title_en": "A condensed heterocyclic compound and an organic electroluminescent device containing the compound",
+      "summary_ko": "붕소·질소 구조 분자의 평면을 고정하고 강한 전자 끌개인 티아디아졸을 도입해 발광을 600 nm 이후로 적색 이동시켜 초협대역 적색 발광을 얻는다. 청구항 1은 일반식 1과 2로 표현된다.",
+      "markush_image": "CN118724933A_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN118724933A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(330×484 PNG) 원본 그대로 발췌 — 청구항 1 일반식 1·2 (X1·X2, Ra1~Ra15, Rb1~Rb13) — 티아디아졸 1개·2개 도식. Google Patents 청구항 1 도면 칸은 patent-image-not-available(이미지 미제공)이고 Patsnap Eureka 초록 도면은 소자 층 구조 개략도라 마쿠시가 아님 → CN118724933A_abstract_eureka.png에 별도 보존.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN118724933A/en",
+        "gp_zh": "https://patents.google.com/patent/CN118724933A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN118724933A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "X1, X2",
+          "abbr": "결합 없음 또는 단일 결합",
+          "note": ""
+        },
+        {
+          "key": "Ra1~Ra15, Rb1~Rb13",
+          "abbr": "H, D, halogen, CN, NO2, silyl, C1-50 alkyl, C1-20 alkenyl, C1-20 alkynyl, C1-50 alkoxy, C1-20 fluoroalkyl, C1-20 fluoroalkoxy, C3-50 Cyalkyl, C6-50 aryl, C5-50 heterocyclyl",
+          "note": "sub./unsub. (silyl은 치환형)"
+        },
+        {
+          "key": "고리 형성",
+          "abbr": "Ra8/Ra9, Ra11/Ra12, Rb6/Rb7, Rb9/Rb10 쌍이 서로 결합해 5~50원 포화·불포화 고리 형성 가능",
+          "note": "인접 2개 치환기 → 고리 융합 가능"
+        }
+      ],
+      "claim_count": 7,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "legal_events": [
+        {
+          "date": "2024-06-21",
+          "code": "",
+          "title": "Application filed"
+        },
+        {
+          "date": "2024-06-21",
+          "code": "",
+          "title": "Priority to CN202410813700.6"
+        },
+        {
+          "date": "2024-10-01",
+          "code": "",
+          "title": "Publication of CN118724933A"
+        },
+        {
+          "date": "",
+          "code": "",
+          "title": "Legal status: Pending (Google Patents)"
+        }
+      ],
+      "family": "CN 단독 출원. Google Patents 우선권·패밀리 표시에 해외 출원 없음(조회 시점 기준).",
+      "family_diff_note": "같은 날(2024-06-21) 출원된 CN118745195A, CN119101075A와 별개 출원(출원번호 다름). 청구항 1이 다르다: 본건은 일반식 1·2로 티아디아졸 도입(초록), CN118745195A는 일반식 1~3과 Rb1~Rb8 중 1개 이상 CN, CN119101075A는 일반식 1~4와 Rb1~Rb4 = H 또는 CN. 치환기 정의 문구는 거의 같음.",
+      "notes": "1차 산출 시점에는 Google Patents EN/ZH 청구항 1의 일반식이 \"patent-image-not-available\"로 이미지가 제공되지 않아 식 도면 확인 불가였음; 치환기 정의는 청구항 텍스트(기계번역) 기준. 청구항 5~7은 소자 청구항(화합물 인용). 독립항은 1항. 2026-12-23 11:06 KST 보강: 공개공보 CN118724933A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(청구항 1 일반식 1·2 (X1·X2, Ra1~Ra15, Rb1~Rb13) — 티아디아졸 1개·2개 도식, 330×484 PNG)을 원본 그대로 발췌해 markush_image로 교체. 기존 Patsnap Eureka 초록 도면(소자 층 구조 개략도)은 CN118724933A_abstract_eureka.png로 분리 보존.",
+      "checked_at": "2026-12-23 10:57 KST",
+      "source": "Google Patents EN/ZH live + Patsnap Eureka live",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch2",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN118724933A_markush.png",
+      "image_source_path": "CN118724933A_markush.png",
+      "image_code": "PDF",
+      "caption": "공개공보 CN118724933A 원문 PDF p.2 원본 발췌 · 청구항 1 일반식 1·2 (X1·X2, Ra1~Ra15, Rb1~Rb13) — 티아디아졸 1개·2개 도식",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN118745195A",
+      "pub_number": "CN118745195A",
+      "family_id": "CN118745195A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "B/N 방향족 축합환에 시아노기를 도입한 황록~적색 발광 화합물(초록). 공개공보 PDF 청구항 1 일반식 1~3에서 B-N 다환 골격 확인(CN 필수 조건은 청구항 1 본문).",
+      "legal_status": "Pending (Google Patents 표기: 출원공개·실질심사 대기 추정, 법적 결론 아님)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2024-06-21",
+      "priority_date": "2024-06-21",
+      "pub_date": "2024-10-08",
+      "grant_date": "",
+      "expiry_est": "",
+      "app_no": "CN202410814102.0",
+      "pub_number_a": "CN118745195A",
+      "title_ko": "축합 헤테로고리 화합물 및 이를 포함하는 유기 전계발광 소자",
+      "title_en": "A condensed heterocyclic compound and an organic electroluminescent device containing the compound",
+      "summary_ko": "붕소·질소 방향족 축합환 구조의 분자 평면을 고정하고 시아노기를 도입해 스펙트럼을 적색 이동시키며, 시아노기 개수로 이동 정도를 조절해 황록색에서 적색까지 발광을 얻는다. 청구항 1은 일반식 1~3으로 표현되며 Rb1~Rb8 중 적어도 하나가 CN이다.",
+      "markush_image": "CN118745195A_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN118745195A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(683×562 PNG) 원본 그대로 발췌 — 청구항 1 일반식 1~3 (Ra1~Ra13, Rb1~Rb8, X1·X2). Google Patents 청구항 1 도면 칸은 patent-image-not-available(이미지 미제공)이고 Patsnap Eureka 초록 도면은 소자 층 구조 개략도라 마쿠시가 아님 → CN118745195A_abstract_eureka.png에 별도 보존.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN118745195A/en",
+        "gp_zh": "https://patents.google.com/patent/CN118745195A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN118745195A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "Ra1~Ra13, Rb1~Rb8",
+          "abbr": "H, D, halogen, CN, NO2, silyl, C1-50 alkyl, C1-20 alkenyl, C1-20 alkynyl, C1-50 alkoxy, C1-20 fluoroalkyl, C1-20 fluoroalkoxy, C3-50 Cyalkyl, C6-50 aryl, C5-50 heteroaryl",
+          "note": "sub./unsub. (silyl은 치환형)"
+        },
+        {
+          "key": "조건",
+          "abbr": "Rb1~Rb8 중 적어도 하나는 CN",
+          "note": ""
+        },
+        {
+          "key": "Ra6, Ra7, Ra9, Ra10",
+          "abbr": "서로 결합해 C3-50 Cyalkyl, C6-50 aryl 또는 C5-50 heteroaryl 고리 형성 가능",
+          "note": "인접 2개 치환기 → 고리 융합 가능"
+        },
+        {
+          "key": "X1, X2",
+          "abbr": "결합 없음 또는 단일 결합",
+          "note": ""
+        }
+      ],
+      "claim_count": 7,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "legal_events": [
+        {
+          "date": "2024-06-21",
+          "code": "",
+          "title": "Application filed"
+        },
+        {
+          "date": "2024-06-21",
+          "code": "",
+          "title": "Priority to CN202410814102.0"
+        },
+        {
+          "date": "2024-10-08",
+          "code": "",
+          "title": "Publication of CN118745195A"
+        },
+        {
+          "date": "",
+          "code": "",
+          "title": "Legal status: Pending (Google Patents)"
+        }
+      ],
+      "family": "CN 단독 출원. Google Patents 우선권·패밀리 표시에 해외 출원 없음(조회 시점 기준).",
+      "family_diff_note": "CN118724933A, CN119101075A와 같은 날 별개 출원. 청구항 1 차이는 CN118724933A 레코드의 family_diff_note 참조. 본건은 CN 치환이 필수 조건인 점이 특징.",
+      "notes": "1차 산출 시점에는 Google Patents EN/ZH 청구항 1의 일반식이 \"patent-image-not-available\"로 이미지가 제공되지 않아 식 도면 확인 불가였음; 치환기 정의는 청구항 텍스트(기계번역) 기준. 청구항 5~7은 소자 청구항(화합물 인용). 독립항은 1항. 2026-12-23 11:06 KST 보강: 공개공보 CN118745195A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(청구항 1 일반식 1~3 (Ra1~Ra13, Rb1~Rb8, X1·X2), 683×562 PNG)을 원본 그대로 발췌해 markush_image로 교체. 기존 Patsnap Eureka 초록 도면(소자 층 구조 개략도)은 CN118745195A_abstract_eureka.png로 분리 보존.",
+      "checked_at": "2026-12-23 10:57 KST",
+      "source": "Google Patents EN/ZH live + Patsnap Eureka live",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch2",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN118745195A_markush.png",
+      "image_source_path": "CN118745195A_markush.png",
+      "image_code": "PDF",
+      "caption": "공개공보 CN118745195A 원문 PDF p.2 원본 발췌 · 청구항 1 일반식 1~3 (Ra1~Ra13, Rb1~Rb8, X1·X2)",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN119101075A",
+      "pub_number": "CN119101075A",
+      "family_id": "CN119101075A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "B/N 구조 단위에 피라진·벤조티오펜(시안 치환 포함)을 도입한 주황~적색 발광 화합물(초록). 공개공보 PDF 청구항 1 일반식 1~4에서 B-N 다환 골격 확인.",
+      "legal_status": "Pending (Google Patents 표기: 출원공개·실질심사 대기 추정, 법적 결론 아님)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2024-06-21",
+      "priority_date": "2024-06-21",
+      "pub_date": "2024-12-10",
+      "grant_date": "",
+      "expiry_est": "",
+      "app_no": "CN202410814087.X",
+      "pub_number_a": "CN119101075A",
+      "title_ko": "축합 헤테로고리 화합물 및 이를 포함하는 유기 전계발광 소자",
+      "title_en": "A condensed heterocyclic compound and an organic electroluminescent element containing the compound",
+      "summary_ko": "붕소·질소 구조 단위에 피라진, 벤조티오펜, 시안 치환 피라진, 시안 치환 벤조티오펜 같은 강한 전자 끌개 기를 도입하고 분자를 평면으로 고정해 형광 스펙트럼을 적색 이동시킨다. 주황~적색의 협대역 발광 재료를 얻는다. 청구항 1은 일반식 1~4로 표현된다.",
+      "markush_image": "CN119101075A_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN119101075A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(718×563 PNG) 원본 그대로 발췌 — 청구항 1 일반식 1~4 (X1, Rb1~Rb4, Ra1~Ra14). Google Patents 청구항 1 도면 칸은 patent-image-not-available(이미지 미제공)이고 Patsnap Eureka 초록 도면은 소자 층 구조 개략도라 마쿠시가 아님 → CN119101075A_abstract_eureka.png에 별도 보존.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN119101075A/en",
+        "gp_zh": "https://patents.google.com/patent/CN119101075A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN119101075A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "X1",
+          "abbr": "결합 없음 또는 단일 결합",
+          "note": ""
+        },
+        {
+          "key": "Rb1~Rb4",
+          "abbr": "H, CN",
+          "note": ""
+        },
+        {
+          "key": "Ra1~Ra14",
+          "abbr": "H, D, halogen, CN, NO2, silyl, C1-50 alkyl, C1-20 alkenyl, C1-20 alkynyl, C1-50 alkoxy, C1-20 fluoroalkyl, C1-20 fluoroalkoxy, C3-50 Cyalkyl, C6-50 aryl, C5-50 heterocyclyl",
+          "note": "sub./unsub. (silyl은 치환형)"
+        },
+        {
+          "key": "고리 형성",
+          "abbr": "Ra7/Ra8, Ra10/Ra11 쌍이 서로 결합해 C3-50 Cyalkyl, C6-50 aryl, C5-50 heterocyclyl 고리 형성 가능",
+          "note": "인접 2개 치환기 → 고리 융합 가능"
+        }
+      ],
+      "claim_count": 7,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "legal_events": [
+        {
+          "date": "2024-06-21",
+          "code": "",
+          "title": "Application filed"
+        },
+        {
+          "date": "2024-06-21",
+          "code": "",
+          "title": "Priority to CN202410814087.X"
+        },
+        {
+          "date": "2024-12-10",
+          "code": "",
+          "title": "Publication of CN119101075A"
+        },
+        {
+          "date": "",
+          "code": "",
+          "title": "Legal status: Pending (Google Patents)"
+        }
+      ],
+      "family": "CN 단독 출원. Google Patents 우선권·패밀리 표시에 해외 출원 없음(조회 시점 기준).",
+      "family_diff_note": "CN118724933A, CN118745195A와 같은 날 별개 출원. 청구항 1 차이는 CN118724933A 레코드의 family_diff_note 참조. 본건은 일반식 1~4이고 Rb1~Rb4는 H 또는 CN.",
+      "notes": "1차 산출 시점에는 Google Patents EN/ZH 청구항 1의 일반식이 \"patent-image-not-available\"로 이미지가 제공되지 않아 식 도면 확인 불가였음; 치환기 정의는 청구항 텍스트(기계번역) 기준. 청구항 5~7은 소자 청구항(화합물 인용). 독립항은 1항. 2026-12-23 11:06 KST 보강: 공개공보 CN119101075A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(청구항 1 일반식 1~4 (X1, Rb1~Rb4, Ra1~Ra14), 718×563 PNG)을 원본 그대로 발췌해 markush_image로 교체. 기존 Patsnap Eureka 초록 도면(소자 층 구조 개략도)은 CN119101075A_abstract_eureka.png로 분리 보존.",
+      "checked_at": "2026-12-23 10:57 KST",
+      "source": "Google Patents EN/ZH live + Patsnap Eureka live",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch2",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN119101075A_markush.png",
+      "image_source_path": "CN119101075A_markush.png",
+      "image_code": "PDF",
+      "caption": "공개공보 CN119101075A 원문 PDF p.2 원본 발췌 · 청구항 1 일반식 1~4 (X1, Rb1~Rb4, Ra1~Ra14)",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN118702711A",
+      "pub_number": "CN118702711A",
+      "family_id": "CN118702711A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "B와 N 두 개가 있는 다환 융합 골격에 스파이로플루오렌 2개가 결합한 일반식 1(금속 없음).",
+      "legal_status": "Pending (Google Patents 표기: 출원공개·실질심사 대기 추정, 법적 결론 아님)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2024-07-02",
+      "priority_date": "2024-07-02",
+      "pub_date": "2024-09-27",
+      "grant_date": "",
+      "expiry_est": "",
+      "app_no": "CN202410881333.3",
+      "pub_number_a": "CN118702711A",
+      "title_ko": "축합 헤테로고리 화합물, 그 응용 및 이를 포함하는 유기 전계발광 소자",
+      "title_en": "A condensed heterocyclic compound and its application and an organic electroluminescent device containing the compound",
+      "summary_ko": "B/N 다환 골격 아래쪽에 스파이로플루오렌 두 개가 결합한 일반식 1의 화합물이다. 알킬, 중수소화 알킬, D, F, 알콕시 등 비활성 기를 특정 위치에 치환해 분자간 입체 장애를 키우고 노화 반응을 억제해 소자 안정성을 높인다.",
+      "markush_image": "CN118702711A_markush.png",
+      "markush_source": "Patsnap Eureka 공개 초록 도면 CN118702711A.png(897x765 PNG) 원본 그대로 저장. 내용은 청구항 1의 일반식 1 구조식. Google Patents 도면 칸은 patent-image-not-available.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN118702711A/en",
+        "gp_zh": "https://patents.google.com/patent/CN118702711A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN118702711A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "R1~R5",
+          "abbr": "H, D, F, silyl(C1-50), C1-50 alkyl, C1-50 alkoxy, C1-20 fluoroalkyl, C1-20 fluoroalkoxy, C3-50 Cyalkyl, C6-50 aryl",
+          "note": "sub./unsub. · a, b, c, d = 1~3"
+        },
+        {
+          "key": "R11~R14",
+          "abbr": "H, D, F, CN, silyl(C1-50), C1-50 alkyl, C1-50 alkoxy, C1-20 fluoroalkyl, C1-20 fluoroalkoxy, C3-50 Cyalkyl, C6-50 aryl, diphenylamino",
+          "note": "sub./unsub. · e, f, g, h = 1~4"
+        },
+        {
+          "key": "조건",
+          "abbr": "R5, R11~R14 중 적어도 하나는 H가 아님",
+          "note": ""
+        }
+      ],
+      "claim_count": 9,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "legal_events": [
+        {
+          "date": "2024-07-02",
+          "code": "",
+          "title": "Application filed"
+        },
+        {
+          "date": "2024-07-02",
+          "code": "",
+          "title": "Priority to CN202410881333.3"
+        },
+        {
+          "date": "2024-09-27",
+          "code": "",
+          "title": "Publication of CN118702711A"
+        },
+        {
+          "date": "",
+          "code": "",
+          "title": "Legal status: Pending (Google Patents)"
+        }
+      ],
+      "family": "CN 단독 출원. Google Patents 우선권·패밀리 표시에 해외 출원 없음(조회 시점 기준).",
+      "family_diff_note": "해당 없음(단독 공보).",
+      "notes": "원문 번역문에 'a. b, c and d'로 구두점 오류가 있으나 a, b, c, d를 뜻하는 것으로 해석(임의 보정하지 않고 기록). 청구항 7~9는 소자 청구항. 도면 속 식 표기 글자는 원본 그대로.",
+      "checked_at": "2026-12-23 10:57 KST",
+      "source": "Google Patents EN/ZH live + Patsnap Eureka live",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch2",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN118702711A_markush.png",
+      "image_source_path": "CN118702711A_markush.png",
+      "image_code": "Eureka",
+      "caption": "Patsnap Eureka 공개 초록 도면 원본 · 청구항 1 일반식 1",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN118772186A",
+      "pub_number": "CN118772186A",
+      "family_id": "CN118772186A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "인돌로카바졸 변성 디페닐아민 기반 B/N 화합물. 공개공보 PDF 청구항 1 도면은 통식 구조 + Q1 구조식이며 X1이 H 또는 B로 정의돼 B 없는 구조가 포함될 수 있음 → MR-TADF / 붕소 잠정 분류.",
+      "legal_status": "Pending (Google Patents 표기: 출원공개·실질심사 대기 추정, 법적 결론 아님)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2024-07-19",
+      "priority_date": "2024-07-19",
+      "pub_date": "2024-10-15",
+      "grant_date": "",
+      "expiry_est": "",
+      "app_no": "CN202410977633.1",
+      "pub_number_a": "CN118772186A",
+      "title_ko": "인돌로카바졸 변성 디페닐아민 기반 B/N 화합물 및 그 응용",
+      "title_en": "A B/N compound prepared based on indolecarbazole-modified diphenylamine moiety and its application",
+      "summary_ko": "인돌로카바졸로 수식한 디페닐아민 단위로 만든 B/N형 MR-TADF 재료이다. 높은 외부양자효율, 좁은 발광 스펙트럼, 조절 가능한 단일항·삼중항 준위, 고색순도 청색 발광을 내세운다.",
+      "markush_image": "CN118772186A_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN118772186A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(602×286 PNG) 원본 그대로 발췌 — 청구항 1 통식 구조 + Q1 구조식 (Z1~Z3, R1~R6, X1). Google Patents 청구항 1 도면 칸은 patent-image-not-available(이미지 미제공)이고 Patsnap Eureka 초록 도면은 소자 층 구조 개략도라 마쿠시가 아님 → CN118772186A_abstract_eureka.png에 별도 보존.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN118772186A/en",
+        "gp_zh": "https://patents.google.com/patent/CN118772186A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN118772186A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "Z1, Z2, Z3",
+          "abbr": "인접한 두 치환기가 구조식 Q1의 #에 단일 결합으로 연결",
+          "note": "인접 2개 치환기 → 고리 융합"
+        },
+        {
+          "key": "R1, R2",
+          "abbr": "H, C1-4 alkyl",
+          "note": "sub./unsub."
+        },
+        {
+          "key": "R3, R4, R5",
+          "abbr": "H, phenyl, diphenylamino",
+          "note": "sub./unsub."
+        },
+        {
+          "key": "R6",
+          "abbr": "H, C1-4 alkyl, C6-18 aryl",
+          "note": "sub./unsub."
+        },
+        {
+          "key": "X1",
+          "abbr": "H 또는 B",
+          "note": ""
+        }
+      ],
+      "claim_count": 7,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "legal_events": [
+        {
+          "date": "2024-07-19",
+          "code": "",
+          "title": "Application filed"
+        },
+        {
+          "date": "2024-07-19",
+          "code": "",
+          "title": "Priority to CN202410977633.1"
+        },
+        {
+          "date": "2024-10-15",
+          "code": "",
+          "title": "Publication of CN118772186A"
+        },
+        {
+          "date": "",
+          "code": "",
+          "title": "Legal status: Pending (Google Patents)"
+        }
+      ],
+      "family": "CN 단독 출원. Google Patents 우선권·패밀리 표시에 해외 출원 없음(조회 시점 기준).",
+      "family_diff_note": "해당 없음(단독 공보).",
+      "notes": "1차 산출 시점에는 Google Patents EN/ZH 청구항 1의 일반식이 \"patent-image-not-available\"로 이미지가 제공되지 않아 식 도면 확인 불가였음; 치환기 정의는 청구항 텍스트(기계번역) 기준. X1이 H일 수 있어 붕소가 없는 구조가 청구항에 포함될 가능성이 있다. 이 때문에 MR-TADF / 붕소는 잠정 분류(제목·초록은 B/N 화합물). 청구항 6·7은 소자 청구항. 2026-12-23 11:06 KST 보강: 공개공보 CN118772186A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(청구항 1 통식 구조 + Q1 구조식 (Z1~Z3, R1~R6, X1), 602×286 PNG)을 원본 그대로 발췌해 markush_image로 교체. 기존 Patsnap Eureka 초록 도면(소자 층 구조 개략도)은 CN118772186A_abstract_eureka.png로 분리 보존.",
+      "checked_at": "2026-12-23 10:57 KST",
+      "source": "Google Patents EN/ZH live + Patsnap Eureka live",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch2",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN118772186A_markush.png",
+      "image_source_path": "CN118772186A_markush.png",
+      "image_code": "PDF",
+      "caption": "공개공보 CN118772186A 원문 PDF p.2 원본 발췌 · 청구항 1 통식 구조 + Q1 구조식 (Z1~Z3, R1~R6, X1)",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN119039334A",
+      "pub_number": "CN119039334A",
+      "family_id": "CN119039334A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "B/N 축합 코어에 X를 가진 5원환과 디아릴아미노기가 결합합니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2024-09-20",
+      "priority_date": "2024-09-20",
+      "pub_date": "2024-11-29",
+      "app_no": "CN202411312796.4A",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN119039334A",
+      "title_ko": "축합 헤테로고리 화합물과 이를 포함한 유기 전계발광 소자",
+      "title_en": "Condensed heterocycles Compounds and compositions comprising organic electroluminescent device of the compound",
+      "summary_ko": "B/N 축합 코어에 X를 가진 5원환과 디아릴아미노기가 결합합니다. 가변 고리 A에 두 가지 골격을 두고 Y 및 Ar3-Ar6를 추가 정의합니다.",
+      "markush_image": "CN119039334A_markush.png",
+      "markush_source": "Patsnap Eureka 공개 초록 일반식 1 (486x507 PNG) 원본 바이트 그대로. https://images-eureka.patsnap.com/patent_img/a1879ee5-a3a4-4463-81fe-7247e0efe83b/CN119039334A.png",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN119039334A/en",
+        "gp_zh": "https://patents.google.com/patent/CN119039334A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN119039334A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "R1,R2,Ar1,Ar2,Ar3-Ar6",
+          "abbr": "C6-50 aryl, C2-50 heteroaryl",
+          "note": "sub./unsub.; 각각 독립"
+        },
+        {
+          "key": "R3",
+          "abbr": "H, C1-30 alkyl, C1-30 alkoxy, silyl, C6-50 aryl, C2-50 heteroaryl",
+          "note": "유기기 sub./unsub."
+        },
+        {
+          "key": "X; Y",
+          "abbr": "O/S/Se; O/S/CR4R5/NR6",
+          "note": "앞 목록은 X, 뒤 목록은 Y"
+        },
+        {
+          "key": "고리 A",
+          "abbr": "디아릴아미노 치환 벤젠형 또는 Y 포함 축합 5원환형",
+          "note": "공보 PDF 2쪽 도면에 두 선택형"
+        },
+        {
+          "key": "R4-R6",
+          "abbr": "C1-30 alkyl, C6-50 aryl, C2-50 heteroaryl",
+          "note": "sub./unsub.; 각각 독립"
+        }
+      ],
+      "claim_count": 7,
+      "independent_claims": [
+        1,
+        5
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "legal_events": [
+        {
+          "date": "2024-11-29",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2024-12-17",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 93569086. 표시 관할 CN 1개.",
+      "family_diff_note": "CN119039335A와 별도 레코드. 공통 일반식 1의 중심 그림은 유사합니다. 고리 A는 334에서 디아릴아미노형 2가지 및 Y·Ar3-Ar6를 정의하며 335에서 N 포함 축합형 4가지 및 R4/R5를 정의합니다. 둘 다 Google Patents 공보 PDF 2쪽에서 그림을 대조했습니다. 양쪽 조회 2026-12-23 10:55 KST.",
+      "notes": "등록 이력과 만료 예정일 표기 없음. Google Patents 공보 PDF에서 청구항 1 그림 확인.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조. 공보 PDF https://patentimages.storage.googleapis.com/e7/23/59/28384b9847f5dd/CN119039334A.pdf",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN119039334A_markush.png",
+      "image_source_path": "CN119039334A_markush.png",
+      "image_code": "Eureka",
+      "caption": "Patsnap Eureka 공개 초록 도면 원본 · 일반식 1",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN119039335A",
+      "pub_number": "CN119039335A",
+      "family_id": "CN119039335A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "공통 B/N 및 X 포함 5원환 골격에 고리 A를 네 가지 N 포함 축합 형태로 정의합니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2024-09-20",
+      "priority_date": "2024-09-20",
+      "pub_date": "2024-11-29",
+      "app_no": "CN202411316038.XA",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN119039335A",
+      "title_ko": "인돌 또는 카바졸 축합 헤테로고리 화합물과 유기 전계발광 소자",
+      "title_en": "Condensed heterocycles Compounds and compositions comprising organic electroluminescent device of the compound",
+      "summary_ko": "공통 B/N 및 X 포함 5원환 골격에 고리 A를 네 가지 N 포함 축합 형태로 정의합니다. R4와 R5는 H 또는 알킬입니다.",
+      "markush_image": "CN119039335A_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN119039335A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(243×259 PNG) 원본 그대로 발췌 — 청구항 1 일반식 (1) — 고리 A, X(O·S·Se), R1~R3, Ar1·Ar2. Google Patents 도면 칸은 patent-image-not-available(이미지 미제공)이고 Patsnap 초록 도면은 소자 단면도라 마쿠시가 아님. 고리 A의 4가지 구조 도면은 청구항 1 선택지라 제외.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN119039335A/en",
+        "gp_zh": "https://patents.google.com/patent/CN119039335A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN119039335A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "R1,R2,Ar1,Ar2",
+          "abbr": "C6-50 aryl, C2-50 heteroaryl",
+          "note": "sub./unsub.; 각각 독립"
+        },
+        {
+          "key": "R3",
+          "abbr": "H, C1-30 alkyl, C1-30 alkoxy, silyl, C6-50 aryl, C2-50 heteroaryl",
+          "note": "유기기 sub./unsub."
+        },
+        {
+          "key": "X",
+          "abbr": "O, S, Se",
+          "note": ""
+        },
+        {
+          "key": "고리 A",
+          "abbr": "인돌 또는 카바졸 계열의 N 포함 축합 골격 4형",
+          "note": "공보 PDF 2쪽 도면"
+        },
+        {
+          "key": "R4,R5",
+          "abbr": "H, C1-30 alkyl",
+          "note": "알킬 sub./unsub.; 각각 독립"
+        }
+      ],
+      "claim_count": 7,
+      "independent_claims": [
+        1,
+        5
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "legal_events": [
+        {
+          "date": "2024-11-29",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2024-12-17",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 93585826. 표시 관할 CN 1개.",
+      "family_diff_note": "CN119039334A와 별도 레코드. 공통 일반식 1의 중심 그림은 유사합니다. 고리 A는 334에서 디아릴아미노형 2가지 및 Y·Ar3-Ar6를 정의하며 335에서 N 포함 축합형 4가지 및 R4/R5를 정의합니다. 둘 다 Google Patents 공보 PDF 2쪽에서 그림을 대조했습니다. 양쪽 조회 2026-12-23 10:55 KST.",
+      "notes": "등록 이력과 만료 예정일 표기 없음. Google Patents 공보 PDF에서 청구항 1 그림 확인. 독립 PNG로 제공된 Patsnap 대표 그림은 소자 단면도여서 마쿠시 자료에서 제외했습니다. PDF에 내장된 그림은 1차 산출 시점에는 별도 PNG로 추출하지 않았으나, 2026-12-23 11:14 KST 보강에서 원본 그대로 추출했습니다. 2026-12-23 11:14 KST 보강: 공개공보 CN119039335A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(청구항 1 일반식 (1) — 고리 A, X(O·S·Se), R1~R3, Ar1·Ar2, 243×259 PNG)을 원본 그대로 발췌해 markush_image로 저장. 고리 A의 4가지 구조 도면은 청구항 1 선택지라 제외.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조. 공보 PDF https://patentimages.storage.googleapis.com/73/15/21/b6ab16c0267009/CN119039335A.pdf",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN119039335A_markush.png",
+      "image_source_path": "CN119039335A_markush.png",
+      "image_code": "PDF",
+      "caption": "공개공보 CN119039335A 원문 PDF p.2 원본 발췌 · 청구항 1 일반식 (1) — 고리 A, X(O·S·Se), R1~R3, Ar1·Ar2",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN122071485A",
+      "pub_number": "CN122071485A",
+      "family_id": "CN122071485A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "공개 초록은 중심 벤젠을 피롤로 대체한 B/N 골격을 명시합니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2024-11-22",
+      "priority_date": "2024-11-22",
+      "pub_date": "2026-05-22",
+      "app_no": "CN202411685679.2A",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN122071485A",
+      "title_ko": "피롤 기반 붕소 질소 축합 화합물과 유기 전계발광 소자",
+      "title_en": "Condensed heterocycles Compounds and compositions comprising organic electroluminescent device of the compound",
+      "summary_ko": "공개 초록은 중심 벤젠을 피롤로 대체한 B/N 골격을 명시합니다. 피롤 N과 B는 공유결합하며, 두 N 쪽 방향족 고리는 단일 결합으로 연결됩니다.",
+      "markush_image": "",
+      "markush_source": "원본 도면 미제공",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN122071485A/en",
+        "gp_zh": "https://patents.google.com/patent/CN122071485A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN122071485A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "R1,R2",
+          "abbr": "H, F, C1-50 alkyl, C6-50 aryl",
+          "note": "유기기 sub./unsub.; aryl은 고리 탄소 수"
+        },
+        {
+          "key": "R3-R14",
+          "abbr": "H, C1-50 alkyl, C6-50 aryl, diphenylamine",
+          "note": "유기기 sub./unsub.; 인접 2개 치환기 → 고리 융합 가능"
+        }
+      ],
+      "claim_count": 7,
+      "independent_claims": [
+        1,
+        5
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "legal_events": [
+        {
+          "date": "2026-05-22",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2026-06-09",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 99808240. 표시 관할 CN 1개.",
+      "family_diff_note": "",
+      "notes": "등록 이력과 만료 예정일 표기 없음. Google Patents EN 청구항 텍스트 미제공. ZH 청구항 1로 확인. 청구항 1 구조 그림 직접 대조 미확보. Google Patents EN/ZH HTML 그림 자리 비어 있음. 공개 Patsnap PDF 요청 403. 독립 PNG로 제공된 Patsnap 대표 그림은 소자 단면도여서 마쿠시 자료에서 제외했습니다.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조.",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": false,
+      "image_file": "",
+      "image_source_path": "",
+      "image_code": "Eureka",
+      "caption": "원본 도면 미제공",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": [
+        {
+          "code": "no_image",
+          "tone": "warn",
+          "title": "원본 도면 미제공",
+          "body": "공보 원문(Google Patents EN/ZH·Patsnap)에 청구항 1 마쿠시 도면 이미지가 제공되지 않아 도면을 싣지 않았습니다. 가상 도면은 만들지 않았습니다."
+        }
+      ]
+    },
+    {
+      "id": "CN119874746A",
+      "pub_number": "CN119874746A",
+      "family_id": "CN119874746A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "공보 그림에서 스파이로플루오렌-인돌아크리딘 단위와 S 함유 벤조티오펜 단위를 B/N 골격에 결합한 청색 발광재입니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2025-01-27",
+      "priority_date": "2025-01-27",
+      "pub_date": "2025-04-25",
+      "app_no": "CN202510126196.7A",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN119874746A",
+      "title_ko": "붕소 질소 화합물과 그 용도 및 유기 전계발광 소자",
+      "title_en": "Boron-nitrogen compound, application thereof and organic electroluminescent device containing same",
+      "summary_ko": "공보 그림에서 스파이로플루오렌-인돌아크리딘 단위와 S 함유 벤조티오펜 단위를 B/N 골격에 결합한 청색 발광재입니다. 인접 치환기 폐환과 분자 중수소화를 허용합니다.",
+      "markush_image": "CN119874746A_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN119874746A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(365×329 PNG) 원본 그대로 발췌 — 청구항 1 일반식 (1) — R1~R6, Ar1·Ar2, a~e. Google Patents 도면 칸은 patent-image-not-available(이미지 미제공)이고 Patsnap 초록 도면은 소자 단면도라 마쿠시가 아님.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN119874746A/en",
+        "gp_zh": "https://patents.google.com/patent/CN119874746A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN119874746A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "R1",
+          "abbr": "H, alkyl, silyl",
+          "note": "유기기 sub./unsub."
+        },
+        {
+          "key": "R2-R6",
+          "abbr": "H, alkyl, silyl, aryl, heteroaryl, diphenylamino",
+          "note": "유기기 sub./unsub.; 인접 2개 치환기 → 고리 융합 가능"
+        },
+        {
+          "key": "a-e",
+          "abbr": "0-4",
+          "note": "각각 독립"
+        },
+        {
+          "key": "Ar1,Ar2",
+          "abbr": "aryl, heteroaryl",
+          "note": "sub./unsub.; 1항에 C 범위 없음"
+        },
+        {
+          "key": "분자",
+          "abbr": "D 치환 선택 가능",
+          "note": ""
+        }
+      ],
+      "claim_count": 8,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "legal_events": [
+        {
+          "date": "2025-04-25",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2025-05-13",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 95437941. 표시 관할 CN 1개.",
+      "family_diff_note": "",
+      "notes": "등록 이력과 만료 예정일 표기 없음. Google Patents EN 청구항 텍스트 미제공. ZH 청구항 1로 확인. Google Patents 공보 PDF에서 청구항 1 그림 확인. CN119874747A와 같은 날의 별도 출원입니다. 두 공보 청구항 1 그림에서 746은 고정 스파이로플루오렌과 S, 747은 R5/R6 및 O/S/Se 가변임을 확인했습니다. 독립 PNG로 제공된 Patsnap 대표 그림은 소자 단면도여서 마쿠시 자료에서 제외했습니다. PDF에 내장된 그림은 1차 산출 시점에는 별도 PNG로 추출하지 않았으나, 2026-12-23 11:14 KST 보강에서 원본 그대로 추출했습니다. 2026-12-23 11:14 KST 보강: 공개공보 CN119874746A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(청구항 1 일반식 (1) — R1~R6, Ar1·Ar2, a~e, 365×329 PNG)을 원본 그대로 발췌해 markush_image로 저장.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조. 공보 PDF https://patentimages.storage.googleapis.com/59/9c/eb/ea4eb9458311f7/CN119874746A.pdf",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN119874746A_markush.png",
+      "image_source_path": "CN119874746A_markush.png",
+      "image_code": "PDF",
+      "caption": "공개공보 CN119874746A 원문 PDF p.2 원본 발췌 · 청구항 1 일반식 (1) — R1~R6, Ar1·Ar2, a~e",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN119874747A",
+      "pub_number": "CN119874747A",
+      "family_id": "CN119874747A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "공보 그림은 인돌아크리딘의 R5/R6 가변 자리와 O/S/Se 가교를 가진 청색 B/N 발광 코어를 보여 줍니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2025-01-27",
+      "priority_date": "2025-01-27",
+      "pub_date": "2025-04-25",
+      "app_no": "CN202510126425.5A",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN119874747A",
+      "title_ko": "붕소 질소 화합물과 그 용도 및 유기 전계발광 소자",
+      "title_en": "Boron-nitrogen compound, application thereof and organic electroluminescent device containing same",
+      "summary_ko": "공보 그림은 인돌아크리딘의 R5/R6 가변 자리와 O/S/Se 가교를 가진 청색 B/N 발광 코어를 보여 줍니다. R5/R6 결합 시 플루오렌 폐환은 제외됩니다.",
+      "markush_image": "CN119874747A_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN119874747A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(427×358 PNG) 원본 그대로 발췌 — 청구항 1 일반식 (1) — X(O·S·Se), R1~R6, Ar1·Ar2, a~c. Google Patents 도면 칸은 patent-image-not-available(이미지 미제공)이고 Patsnap 초록 도면은 소자 단면도라 마쿠시가 아님.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN119874747A/en",
+        "gp_zh": "https://patents.google.com/patent/CN119874747A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN119874747A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "X",
+          "abbr": "O, S, Se",
+          "note": ""
+        },
+        {
+          "key": "R1-R4",
+          "abbr": "H, alkyl, silyl, aryl, heteroaryl, diphenylamino",
+          "note": "유기기 sub./unsub.; 인접 2개 치환기 → 고리 융합 가능"
+        },
+        {
+          "key": "a; b,c",
+          "abbr": "0-3; 0-4",
+          "note": "각각 독립"
+        },
+        {
+          "key": "R5,R6",
+          "abbr": "alkyl, phenyl",
+          "note": "sub./unsub.; 둘의 폐환 가능, 플루오렌형 제외"
+        },
+        {
+          "key": "Ar1,Ar2",
+          "abbr": "aryl, heteroaryl",
+          "note": "sub./unsub.; 1항에 C 범위 없음"
+        },
+        {
+          "key": "분자",
+          "abbr": "D 치환 선택 가능",
+          "note": ""
+        }
+      ],
+      "claim_count": 8,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "legal_events": [
+        {
+          "date": "2025-04-25",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2025-05-13",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 95444779. 표시 관할 CN 1개.",
+      "family_diff_note": "",
+      "notes": "등록 이력과 만료 예정일 표기 없음. Google Patents EN 청구항 텍스트 미제공. ZH 청구항 1로 확인. Google Patents 공보 PDF에서 청구항 1 그림 확인. CN119874746A와 같은 날의 별도 출원입니다. 두 공보 청구항 1 그림에서 747은 R5/R6 및 O/S/Se가 가변이며 R5/R6에 의한 플루오렌 폐환을 제외합니다. 독립 PNG로 제공된 Patsnap 대표 그림은 소자 단면도여서 마쿠시 자료에서 제외했습니다. PDF에 내장된 그림은 1차 산출 시점에는 별도 PNG로 추출하지 않았으나, 2026-12-23 11:14 KST 보강에서 원본 그대로 추출했습니다. 2026-12-23 11:14 KST 보강: 공개공보 CN119874747A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(청구항 1 일반식 (1) — X(O·S·Se), R1~R6, Ar1·Ar2, a~c, 427×358 PNG)을 원본 그대로 발췌해 markush_image로 저장.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조. 공보 PDF https://patentimages.storage.googleapis.com/68/05/41/e05a97895c18c8/CN119874747A.pdf",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN119874747A_markush.png",
+      "image_source_path": "CN119874747A_markush.png",
+      "image_code": "PDF",
+      "caption": "공개공보 CN119874747A 원문 PDF p.2 원본 발췌 · 청구항 1 일반식 (1) — X(O·S·Se), R1~R6, Ar1·Ar2, a~c",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN119954842A",
+      "pub_number": "CN119954842A",
+      "family_id": "CN119954842A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "B/N 발광 코어 외곽에 탄화수소 축합 방향족 치환기를 도입합니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2025-03-17",
+      "priority_date": "2025-03-17",
+      "pub_date": "2025-05-09",
+      "app_no": "CN202510315578.4A",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN119954842A",
+      "title_ko": "붕소 질소 축합 다환 화합물과 유기 전계발광 소자",
+      "title_en": "A boron-nitrogen fused heterocyclic compound and its application and an organic electroluminescent device containing the compound",
+      "summary_ko": "B/N 발광 코어 외곽에 탄화수소 축합 방향족 치환기를 도입합니다. R1-R8 가운데 적어도 하나에 식 2가 필수입니다.",
+      "markush_image": "CN119954842A_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN119954842A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(411×353 PNG) 원본 그대로 발췌 — 청구항 1 식 (1) — R1~R9, a~h. Google Patents 도면 칸은 patent-image-not-available(이미지 미제공)이고 Patsnap 초록 도면은 소자 단면도라 마쿠시가 아님. 청구항 1이 인용하는 식 (2)·식 (X) 부분 구조 도면은 범위 밖이라 제외.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN119954842A/en",
+        "gp_zh": "https://patents.google.com/patent/CN119954842A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN119954842A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "R1-R9",
+          "abbr": "H, D, F, CN, C1-50 alkyl, C3-50 Cyalkyl, C1-50 silyl, C1-50 alkoxy, C6-50 aryl, C4-50 heteroaryl",
+          "note": "유기기 sub./unsub.; aryl/heteroaryl 고리 탄소 수; R1-R8 중 최소 1개 식 2"
+        },
+        {
+          "key": "a-d; e-h",
+          "abbr": "1-3; 1-4",
+          "note": "각각 독립; 여러 R은 같거나 다를 수 있음"
+        },
+        {
+          "key": "식 2 / L / X",
+          "abbr": "L-X; phenyl 또는 직접결합; 나프탈렌형 고리",
+          "note": "공보는 L을 phenyl로 표기; X의 R21-R28 중 한 자리가 L에 연결"
+        },
+        {
+          "key": "R21-R28",
+          "abbr": "H, D, CN, C1-30 alkyl, C3-50 Cyalkyl, C1-50 alkoxy, C6-30 aryl",
+          "note": "결합 자리 제외, 유기기 sub./unsub.; 인접 2개 치환기 → C10-50 축합 aryl"
+        },
+        {
+          "key": "분자",
+          "abbr": "D 치환 선택 가능",
+          "note": ""
+        }
+      ],
+      "claim_count": 8,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "legal_events": [
+        {
+          "date": "2025-05-09",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2025-05-27",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 95596946. 표시 관할 CN 1개.",
+      "family_diff_note": "",
+      "notes": "등록 이력과 만료 예정일 표기 없음. Google Patents EN 청구항 텍스트 미제공. ZH 청구항 1로 확인. Google Patents 공보 PDF에서 청구항 1 그림 확인. 독립 PNG로 제공된 Patsnap 대표 그림은 소자 단면도여서 마쿠시 자료에서 제외했습니다. PDF에 내장된 그림은 1차 산출 시점에는 별도 PNG로 추출하지 않았으나, 2026-12-23 11:14 KST 보강에서 원본 그대로 추출했습니다. 2026-12-23 11:14 KST 보강: 공개공보 CN119954842A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(청구항 1 식 (1) — R1~R9, a~h, 411×353 PNG)을 원본 그대로 발췌해 markush_image로 저장. 청구항 1이 인용하는 식 (2)·식 (X) 부분 구조 도면은 범위 밖이라 제외.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조. 공보 PDF https://patentimages.storage.googleapis.com/46/72/95/665729f91114ef/CN119954842A.pdf",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN119954842A_markush.png",
+      "image_source_path": "CN119954842A_markush.png",
+      "image_code": "PDF",
+      "caption": "공개공보 CN119954842A 원문 PDF p.2 원본 발췌 · 청구항 1 식 (1) — R1~R9, a~h",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN120004930A",
+      "pub_number": "CN120004930A",
+      "family_id": "CN120004930A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "B/N 녹색 발광 코어에 X 포함 5원환 계열을 도입합니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2025-03-17",
+      "priority_date": "2025-03-17",
+      "pub_date": "2025-05-16",
+      "app_no": "CN202510315549.8A",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN120004930A",
+      "title_ko": "신규 붕소 질소 화합물과 그 용도 및 유기 전계발광 소자",
+      "title_en": "A novel boron-nitrogen compound and its application and an organic electroluminescent device containing the compound",
+      "summary_ko": "B/N 녹색 발광 코어에 X 포함 5원환 계열을 도입합니다. 식 2에 의해 헤테로원자와 주변 축합 범위를 지정합니다.",
+      "markush_image": "CN120004930A_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN120004930A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(322×289 PNG) 원본 그대로 발췌 — 청구항 1 식 (1) — R1~R9, a~h. Google Patents 도면 칸은 patent-image-not-available(이미지 미제공)이고 Patsnap 초록 도면은 소자 단면도라 마쿠시가 아님. 청구항 1이 인용하는 식 (2) 부분 구조 도면은 범위 밖이라 제외.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN120004930A/en",
+        "gp_zh": "https://patents.google.com/patent/CN120004930A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN120004930A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "R1-R9",
+          "abbr": "H, F, C1-50 alkyl, C1-50 silyl, C6-50 aryl, C4-50 heteroaryl",
+          "note": "유기기 sub./unsub.; aryl/heteroaryl 고리 탄소 수; R1-R8 중 최소 1개 식 2"
+        },
+        {
+          "key": "a-d; e-h",
+          "abbr": "1-3; 1-4",
+          "note": "각각 독립; 여러 R은 같거나 다를 수 있음"
+        },
+        {
+          "key": "R10-R13",
+          "abbr": "H, C1-30 alkyl, C6-30 aryl",
+          "note": "유기기 sub./unsub.; 인접 2개 치환기 → C6-30 축합 aryl"
+        },
+        {
+          "key": "X",
+          "abbr": "CR14R15, NR16, O, S, Se",
+          "note": "식 2의 5원환 가교"
+        },
+        {
+          "key": "R14-R16",
+          "abbr": "C1-20 alkyl, C6-20 aryl",
+          "note": "sub./unsub."
+        },
+        {
+          "key": "분자",
+          "abbr": "D 치환 선택 가능",
+          "note": ""
+        }
+      ],
+      "claim_count": 8,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "legal_events": [
+        {
+          "date": "2025-05-16",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2025-06-03",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 95662355. 표시 관할 CN 1개.",
+      "family_diff_note": "",
+      "notes": "등록 이력과 만료 예정일 표기 없음. Google Patents 공보 PDF에서 청구항 1 그림 확인. 독립 PNG로 제공된 Patsnap 대표 그림은 소자 단면도여서 마쿠시 자료에서 제외했습니다. PDF에 내장된 그림은 1차 산출 시점에는 별도 PNG로 추출하지 않았으나, 2026-12-23 11:14 KST 보강에서 원본 그대로 추출했습니다. 2026-12-23 11:14 KST 보강: 공개공보 CN120004930A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(청구항 1 식 (1) — R1~R9, a~h, 322×289 PNG)을 원본 그대로 발췌해 markush_image로 저장. 청구항 1이 인용하는 식 (2) 부분 구조 도면은 범위 밖이라 제외.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조. 공보 PDF https://patentimages.storage.googleapis.com/e3/b6/e7/584bb46300f310/CN120004930A.pdf",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN120004930A_markush.png",
+      "image_source_path": "CN120004930A_markush.png",
+      "image_code": "PDF",
+      "caption": "공개공보 CN120004930A 원문 PDF p.2 원본 발췌 · 청구항 1 식 (1) — R1~R9, a~h",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN120058761A",
+      "pub_number": "CN120058761A",
+      "family_id": "CN120058761A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "B/N 녹색 코어의 서로 다른 위치에 X1-X4 중 지정 기를 도입한 네 가지 일반식입니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2025-03-17",
+      "priority_date": "2025-03-17",
+      "pub_date": "2025-05-30",
+      "app_no": "CN202510316095.6A",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN120058761A",
+      "title_ko": "축합 헤테로고리 화합물과 이를 포함한 유기 전계발광 소자",
+      "title_en": "Condensed heterocycles Compounds and compositions comprising organic electroluminescent device of the compound",
+      "summary_ko": "B/N 녹색 코어의 서로 다른 위치에 X1-X4 중 지정 기를 도입한 네 가지 일반식입니다. 명세서는 전자흡인성 치환으로 안정성을 높이는 설계를 설명합니다.",
+      "markush_image": "CN120058761A_markush.png",
+      "markush_source": "대체 도면: 공개공보 CN120058761A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(685×617 PNG) 원본 그대로 발췌 — 청구항 1 일반식 (1)~(4) — R1~R5, R11~R14, X1~X4. Google Patents 도면 칸은 patent-image-not-available(이미지 미제공)이고 Patsnap 초록 도면은 소자 단면도라 마쿠시가 아님. X1~X4 선택지 도면은 범위 밖이라 제외.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN120058761A/en",
+        "gp_zh": "https://patents.google.com/patent/CN120058761A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN120058761A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "R1-R5,R11-R14",
+          "abbr": "H, D, Cl, Br, F, CN, C1-50 silyl, C1-50 alkyl, C1-50 alkoxy, C3-50 Cyalkyl, C6-50 aryl",
+          "note": "silyl은 sub.만; 기타 유기기 sub./unsub.; Cyalkyl/aryl은 고리 탄소 수"
+        },
+        {
+          "key": "X1-X4",
+          "abbr": "pyridyl, pyrimidinyl, triazinyl, phenyl, quinolinyl 계열 5종",
+          "note": "공보 PDF 2쪽 X 그림에 결합 위치 표시"
+        },
+        {
+          "key": "R21-R26",
+          "abbr": "H, D, C1-20 alkyl, C3-20 Cyalkyl, C1-20 D-alkyl, C3-20 D-Cyalkyl, phenyl",
+          "note": "phenyl은 sub./unsub.; Cyalkyl은 고리 탄소 수"
+        }
+      ],
+      "claim_count": 7,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "legal_events": [
+        {
+          "date": "2025-05-30",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2025-06-17",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 95801843. 표시 관할 CN 1개.",
+      "family_diff_note": "",
+      "notes": "등록 이력과 만료 예정일 표기 없음. Google Patents EN 청구항 텍스트 미제공. ZH 청구항 1로 확인. Google Patents 공보 PDF에서 청구항 1 그림 확인. 독립 PNG로 제공된 Patsnap 대표 그림은 소자 단면도여서 마쿠시 자료에서 제외했습니다. PDF에 내장된 그림은 1차 산출 시점에는 별도 PNG로 추출하지 않았으나, 2026-12-23 11:14 KST 보강에서 원본 그대로 추출했습니다. 2026-12-23 11:14 KST 보강: 공개공보 CN120058761A 원문 PDF(CNIPA 발행, Google Patents 호스팅) p.2 청구항 1의 내장 도면(청구항 1 일반식 (1)~(4) — R1~R5, R11~R14, X1~X4, 685×617 PNG)을 원본 그대로 발췌해 markush_image로 저장. X1~X4 선택지 도면은 범위 밖이라 제외.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조. 공보 PDF https://patentimages.storage.googleapis.com/97/a7/8b/64884e6ab6ea0a/CN120058761A.pdf",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": true,
+      "image_file": "CN120058761A_markush.png",
+      "image_source_path": "CN120058761A_markush.png",
+      "image_code": "PDF",
+      "caption": "공개공보 CN120058761A 원문 PDF p.2 원본 발췌 · 청구항 1 일반식 (1)~(4) — R1~R5, R11~R14, X1~X4",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": []
+    },
+    {
+      "id": "CN120842255A",
+      "pub_number": "CN120842255A",
+      "family_id": "CN120842255A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "명세서는 녹색 B/N 발광재의 플루오렌에 연결된 카바졸 쪽을 축합 또는 질소 도입으로 변형하는 설계를 설명합니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2025-07-10",
+      "priority_date": "2025-07-10",
+      "pub_date": "2025-10-28",
+      "app_no": "CN202510953960.8A",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN120842255A",
+      "title_ko": "신규 축합 헤테로고리 화합물과 그 용도 및 유기 전계발광 소자",
+      "title_en": "A novel fused heterocyclic compound and its application, and an organic electroluminescent device containing the compound",
+      "summary_ko": "명세서는 녹색 B/N 발광재의 플루오렌에 연결된 카바졸 쪽을 축합 또는 질소 도입으로 변형하는 설계를 설명합니다. 식 1은 M/N과 X/Y/Z를 정의합니다.",
+      "markush_image": "",
+      "markush_source": "원본 도면 미제공",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN120842255A/en",
+        "gp_zh": "https://patents.google.com/patent/CN120842255A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN120842255A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "고리 M,N",
+          "abbr": "C6-30 aromatic hydrocarbon ring, C4-20 aromatic heterocycle",
+          "note": "sub./unsub.; M과 N이 동시에 벤젠일 수 없음"
+        },
+        {
+          "key": "X,Y",
+          "abbr": "C, Si",
+          "note": "각각 독립"
+        },
+        {
+          "key": "Z / R",
+          "abbr": "N 또는 CR; H, alkyl, aryl, heteroaryl, diarylamino",
+          "note": "R 유기기 sub./unsub."
+        },
+        {
+          "key": "R1-R5",
+          "abbr": "H, F, alkyl, aryl, heteroaryl",
+          "note": "유기기 sub./unsub.; C 범위 미기재"
+        },
+        {
+          "key": "분자",
+          "abbr": "D 치환 선택 가능",
+          "note": ""
+        }
+      ],
+      "claim_count": 10,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "legal_events": [
+        {
+          "date": "2025-10-28",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2025-11-14",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 97409405. 표시 관할 CN 1개.",
+      "family_diff_note": "CN120865265A와 별도 레코드. 265는 D1-D3 / E1-E4 및 Y1=O/S, 255는 식 1의 M/N 및 X/Y=C/Si, Z=N/CR입니다. 청구항 1 마쿠시 텍스트가 달라 분리했고 도면 직접 대조는 미확보입니다. 양쪽 조회 2026-12-23 10:55 KST.",
+      "notes": "등록 이력과 만료 예정일 표기 없음. 청구항 1 구조 그림 직접 대조 미확보. Google Patents EN/ZH HTML 그림 자리 비어 있음. 공개 Patsnap PDF 요청 403. 독립 PNG로 제공된 Patsnap 대표 그림은 소자 단면도여서 마쿠시 자료에서 제외했습니다.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조.",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": false,
+      "image_file": "",
+      "image_source_path": "",
+      "image_code": "Eureka",
+      "caption": "원본 도면 미제공",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": [
+        {
+          "code": "no_image",
+          "tone": "warn",
+          "title": "원본 도면 미제공",
+          "body": "공보 원문(Google Patents EN/ZH·Patsnap)에 청구항 1 마쿠시 도면 이미지가 제공되지 않아 도면을 싣지 않았습니다. 가상 도면은 만들지 않았습니다."
+        }
+      ]
+    },
+    {
+      "id": "CN120865265A",
+      "pub_number": "CN120865265A",
+      "family_id": "CN120865265A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "초록은 다이보론과 질소를 포함한 방향족 축합 골격을 명시합니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2025-07-10",
+      "priority_date": "2025-07-10",
+      "pub_date": "2025-10-31",
+      "app_no": "CN202510963553.5A",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN120865265A",
+      "title_ko": "다이보론 축합 헤테로고리 화합물과 유기 전계발광 소자",
+      "title_en": "Condensed heterocycles Compounds and compositions comprising organic electroluminescent device of the compound",
+      "summary_ko": "초록은 다이보론과 질소를 포함한 방향족 축합 골격을 명시합니다. 청구항은 코어 D1-D3과 외곽 X1의 E1-E4를 결합합니다.",
+      "markush_image": "",
+      "markush_source": "원본 도면 미제공",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN120865265A/en",
+        "gp_zh": "https://patents.google.com/patent/CN120865265A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN120865265A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "코어; X1",
+          "abbr": "D1/D2/D3; E1/E2/E3/E4",
+          "note": "식 번호와 선택 관계 확인, 그림상 결합 위치 미확인"
+        },
+        {
+          "key": "R1-R17",
+          "abbr": "H, D, F, C1-50 silyl, C1-50 alkyl, C1-20 alkenyl, C2-20 alkynyl, C1-50 alkoxy, C1-20 fluoroalkyl, C1-20 fluoroalkoxy, C3-50 Cyalkyl, C6-50 aryl, 5-50원 monovalent heterocyclyl",
+          "note": "silyl은 sub.만; 기타 유기기 sub./unsub.; alkenyl 하한 1은 원문 유지; Cyalkyl/aryl은 고리 탄소 수"
+        },
+        {
+          "key": "Y1",
+          "abbr": "O, S",
+          "note": ""
+        }
+      ],
+      "claim_count": 7,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "legal_events": [
+        {
+          "date": "2025-10-31",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2025-11-18",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 97471399. 표시 관할 CN 1개.",
+      "family_diff_note": "CN120842255A와 별도 레코드. 265는 D1-D3 / E1-E4 및 Y1=O/S, 255는 식 1의 M/N 및 X/Y=C/Si, Z=N/CR입니다. 청구항 1 마쿠시 텍스트가 달라 분리했고 도면 직접 대조는 미확보입니다. 양쪽 조회 2026-12-23 10:55 KST.",
+      "notes": "등록 이력과 만료 예정일 표기 없음. 청구항 1 구조 그림 직접 대조 미확보. Google Patents EN/ZH HTML 그림 자리 비어 있음. 공개 Patsnap PDF 요청 403. 원문 alkenyl 하한 C1을 유지했습니다. 독립 PNG로 제공된 Patsnap 대표 그림은 소자 단면도여서 마쿠시 자료에서 제외했습니다.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조.",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": false,
+      "image_file": "",
+      "image_source_path": "",
+      "image_code": "Eureka",
+      "caption": "원본 도면 미제공",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": [
+        {
+          "code": "no_image",
+          "tone": "warn",
+          "title": "원본 도면 미제공",
+          "body": "공보 원문(Google Patents EN/ZH·Patsnap)에 청구항 1 마쿠시 도면 이미지가 제공되지 않아 도면을 싣지 않았습니다. 가상 도면은 만들지 않았습니다."
+        }
+      ]
+    },
+    {
+      "id": "CN121085951A",
+      "pub_number": "CN121085951A",
+      "family_id": "CN121085951A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "초록의 B/N 방향족 축합 골격은 공액기와 플루오레닐 폐환을 적용한 깊은 녹색 발광재입니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2025-10-20",
+      "priority_date": "2025-10-20",
+      "pub_date": "2025-12-09",
+      "app_no": "CN202511501218.XA",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN121085951A",
+      "title_ko": "깊은 녹색 붕소 질소 축합 헤테로고리 화합물과 유기 전계발광 소자",
+      "title_en": "Condensed heterocycles Compounds and compositions comprising organic electroluminescent device of the compound",
+      "summary_ko": "초록의 B/N 방향족 축합 골격은 공액기와 플루오레닐 폐환을 적용한 깊은 녹색 발광재입니다. 식 1은 Z1-Z3, X와 가변 고리 A를 정의합니다.",
+      "markush_image": "",
+      "markush_source": "원본 도면 미제공",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN121085951A/en",
+        "gp_zh": "https://patents.google.com/patent/CN121085951A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN121085951A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "Z1-Z3",
+          "abbr": "C-R 또는 N",
+          "note": "C-R이 둘 이상이면 R은 서로 독립"
+        },
+        {
+          "key": "R,R1-R13",
+          "abbr": "H, D, Cl, Br, F, CN, C1-50 silyl, C1-50 alkyl, C1-50 alkoxy, C3-50 Cyalkyl, C6-50 aryl",
+          "note": "silyl은 sub.만; 기타 유기기 sub./unsub.; Cyalkyl/aryl은 고리 탄소 수"
+        },
+        {
+          "key": "X",
+          "abbr": "C, Si",
+          "note": ""
+        },
+        {
+          "key": "고리 A",
+          "abbr": "C6-50; naphthalene, phenanthrene, pyrene, fluorene, fluoranthene, carbazole, triphenylene, dibenzofuran, dibenzothiophene",
+          "note": "sub./unsub.; 원문 상위 명칭은 방향족 탄화수소 고리지만 헤테로 고리도 별도 목록에 포함"
+        }
+      ],
+      "claim_count": 8,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "legal_events": [
+        {
+          "date": "2025-12-09",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2025-12-26",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 97892044. 표시 관할 CN 1개.",
+      "family_diff_note": "",
+      "notes": "등록 이력과 만료 예정일 표기 없음. Google Patents EN 청구항 텍스트 미제공. ZH 청구항 1로 확인. 청구항 1 구조 그림 직접 대조 미확보. Google Patents EN/ZH HTML 그림 자리 비어 있음. 공개 Patsnap PDF 요청 403. 원문 고리 A 상위 명칭과 실제 열거 사이 차이를 유지했습니다. 독립 PNG로 제공된 Patsnap 대표 그림은 소자 단면도여서 마쿠시 자료에서 제외했습니다.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조.",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": false,
+      "image_file": "",
+      "image_source_path": "",
+      "image_code": "Eureka",
+      "caption": "원본 도면 미제공",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": [
+        {
+          "code": "no_image",
+          "tone": "warn",
+          "title": "원본 도면 미제공",
+          "body": "공보 원문(Google Patents EN/ZH·Patsnap)에 청구항 1 마쿠시 도면 이미지가 제공되지 않아 도면을 싣지 않았습니다. 가상 도면은 만들지 않았습니다."
+        }
+      ]
+    },
+    {
+      "id": "CN121426825A",
+      "pub_number": "CN121426825A",
+      "family_id": "CN121426825A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "초록은 단일 스파이로 FBN 기반 B/N 녹색 코어의 나프탈렌 및 퀴놀린 계열 확장을 설명합니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2025-10-20",
+      "priority_date": "2025-10-20",
+      "pub_date": "2026-01-30",
+      "app_no": "CN202511499934.9A",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN121426825A",
+      "title_ko": "신규 축합 헤테로고리 화합물과 그 용도 및 유기 전계발광 소자",
+      "title_en": "A novel fused heterocyclic compound, its applications, and an organic electroluminescent device comprising the compound.",
+      "summary_ko": "초록은 단일 스파이로 FBN 기반 B/N 녹색 코어의 나프탈렌 및 퀴놀린 계열 확장을 설명합니다. 식 1은 연결 고리 Q1/Q2 및 Z 자리의 폐환을 규정합니다.",
+      "markush_image": "",
+      "markush_source": "원본 도면 미제공",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN121426825A/en",
+        "gp_zh": "https://patents.google.com/patent/CN121426825A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN121426825A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "X",
+          "abbr": "직접결합, O, S",
+          "note": ""
+        },
+        {
+          "key": "Q1",
+          "abbr": "naphthyl, quinolyl, 나프탈렌 함유 축합 고리기, 퀴놀린 함유 축합 고리기",
+          "note": "sub./unsub.; 연결점은 나프탈렌 또는 퀴놀린 고리 위"
+        },
+        {
+          "key": "Q2",
+          "abbr": "C6-30 aryl, C5-30 heteroaryl, C18-30 triarylamino",
+          "note": "sub./unsub."
+        },
+        {
+          "key": "Z1,Z2 / R",
+          "abbr": "N 또는 CR; H, C1-30 alkyl, C6-30 aryl",
+          "note": "유기기 sub./unsub.; 양쪽 CR이면 R은 같거나 다를 수 있음; 인접 R과 결합 탄소 → C6-30 aryl 또는 C5-30 heteroaryl 폐환"
+        },
+        {
+          "key": "R1-R5",
+          "abbr": "H, F, CN, C1-30 alkyl, C3-30 silyl, C6-30 aryl, C5-30 heteroaryl",
+          "note": "유기기 sub./unsub."
+        },
+        {
+          "key": "분자",
+          "abbr": "D 치환 선택 가능",
+          "note": ""
+        }
+      ],
+      "claim_count": 10,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "legal_events": [
+        {
+          "date": "2026-01-30",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2026-02-17",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 98547044. 표시 관할 CN 1개.",
+      "family_diff_note": "",
+      "notes": "등록 이력과 만료 예정일 표기 없음. Google Patents EN 청구항 텍스트 미제공. ZH 청구항 1로 확인. 청구항 1 구조 그림 직접 대조 미확보. Google Patents EN/ZH HTML 그림 자리 비어 있음. 공개 Patsnap PDF 요청 403. 독립 PNG로 제공된 Patsnap 대표 그림은 소자 단면도여서 마쿠시 자료에서 제외했습니다.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조.",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": false,
+      "image_file": "",
+      "image_source_path": "",
+      "image_code": "Eureka",
+      "caption": "원본 도면 미제공",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": [
+        {
+          "code": "no_image",
+          "tone": "warn",
+          "title": "원본 도면 미제공",
+          "body": "공보 원문(Google Patents EN/ZH·Patsnap)에 청구항 1 마쿠시 도면 이미지가 제공되지 않아 도면을 싣지 않았습니다. 가상 도면은 만들지 않았습니다."
+        }
+      ]
+    },
+    {
+      "id": "CN121405727A",
+      "pub_number": "CN121405727A",
+      "family_id": "CN121405727A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "명세서는 N 결합 아릴 인접 위치에 고리형 입체 차폐기를 도입한 B/N 청색 발광재를 설명합니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2025-11-07",
+      "priority_date": "2025-11-07",
+      "pub_date": "2026-01-27",
+      "app_no": "CN202511623061.8A",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN121405727A",
+      "title_ko": "아다만틸을 포함한 축합 헤테로고리 화합물과 유기 전계발광 소자",
+      "title_en": "A fused heterocyclic compound, its applications, and an organic electroluminescent device comprising the compound.",
+      "summary_ko": "명세서는 N 결합 아릴 인접 위치에 고리형 입체 차폐기를 도입한 B/N 청색 발광재를 설명합니다. 독립항은 아다만틸을 최소 한 개 요구합니다.",
+      "markush_image": "",
+      "markush_source": "원본 도면 미제공",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN121405727A/en",
+        "gp_zh": "https://patents.google.com/patent/CN121405727A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN121405727A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "고리 A",
+          "abbr": "식 1의 고리 A 도면 지정형",
+          "note": "도면 대안 세부 미확인"
+        },
+        {
+          "key": "X,Y",
+          "abbr": "O, S",
+          "note": "각각 독립"
+        },
+        {
+          "key": "Ar1,Ar2",
+          "abbr": "C6-30 aryl, C5-30 heteroaryl",
+          "note": "sub./unsub."
+        },
+        {
+          "key": "R1,R2",
+          "abbr": "C6-20 Cyalkyl, C10-20 adamantyl",
+          "note": "sub./unsub.; R1/R2 중 최소 1개 해당; 분자 내 최소 1개 adamantyl 별도 조건"
+        },
+        {
+          "key": "R3-R10",
+          "abbr": "H, C1-20 alkyl, C3-20 silyl, C6-30 aryl",
+          "note": "유기기 sub./unsub.; 인접 2개 치환기 → 고리 융합 가능"
+        },
+        {
+          "key": "a-d",
+          "abbr": "0-4",
+          "note": "각각 독립"
+        },
+        {
+          "key": "분자",
+          "abbr": "D 치환 선택 가능",
+          "note": ""
+        }
+      ],
+      "claim_count": 8,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "legal_events": [
+        {
+          "date": "2026-01-27",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2026-02-13",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 98489268. 표시 관할 CN 1개.",
+      "family_diff_note": "",
+      "notes": "등록 이력과 만료 예정일 표기 없음. 청구항 1 구조 그림 직접 대조 미확보. Google Patents EN/ZH HTML 그림 자리 비어 있음. 공개 Patsnap PDF 요청 403. 독립 PNG로 제공된 Patsnap 대표 그림은 소자 단면도여서 마쿠시 자료에서 제외했습니다.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조.",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": false,
+      "image_file": "",
+      "image_source_path": "",
+      "image_code": "Eureka",
+      "caption": "원본 도면 미제공",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": [
+        {
+          "code": "no_image",
+          "tone": "warn",
+          "title": "원본 도면 미제공",
+          "body": "공보 원문(Google Patents EN/ZH·Patsnap)에 청구항 1 마쿠시 도면 이미지가 제공되지 않아 도면을 싣지 않았습니다. 가상 도면은 만들지 않았습니다."
+        }
+      ]
+    },
+    {
+      "id": "CN122940771A",
+      "pub_number": "CN122940771A",
+      "family_id": "CN122940771A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "초록은 두 B가 B-C와 B-N 공유결합으로 참여하는 축합 골격을 명시합니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2026-07-15",
+      "priority_date": "2026-07-15",
+      "pub_date": "2026-10-20",
+      "app_no": "CN202611056664.9A",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN122940771A",
+      "title_ko": "신규 다이보론 화합물과 그 용도 및 유기 전계발광 소자",
+      "title_en": "Novel diboron compound and application thereof, and organic electroluminescent device containing compound",
+      "summary_ko": "초록은 두 B가 B-C와 B-N 공유결합으로 참여하는 축합 골격을 명시합니다. 식 1-3에 X의 가변 연결 및 R 치환기 폐환이 포함됩니다.",
+      "markush_image": "",
+      "markush_source": "원본 도면 미제공",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN122940771A/en",
+        "gp_zh": "https://patents.google.com/patent/CN122940771A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN122940771A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "코어; X",
+          "abbr": "식 1/2/3; 없음, 직접결합, O, CR8R9",
+          "note": ""
+        },
+        {
+          "key": "R1-R3",
+          "abbr": "H, F, C1-30 alkyl, C3-50 Cyalkyl, C6-50 aryl, C3-30 silyl",
+          "note": "유기기 sub./unsub.; Cyalkyl/aryl은 고리 탄소 수"
+        },
+        {
+          "key": "R4-R7; a-d",
+          "abbr": "H, C1-30 alkyl, C6-50 aryl; 0-3",
+          "note": "유기기 sub./unsub.; R3/R5는 각각 R2와 폐환 가능"
+        },
+        {
+          "key": "R8,R9",
+          "abbr": "C1-30 alkyl, C6-50 aryl",
+          "note": "sub./unsub.; 두 자리가 폐환하면 sub./unsub. 플루오렌"
+        }
+      ],
+      "claim_count": 8,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "legal_events": [
+        {
+          "date": "2026-10-20",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2026-11-06",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 101651616. 표시 관할 CN 1개.",
+      "family_diff_note": "CN122978157A와 별도 레코드. 157은 식 I 및 R1-R21, Ra/Rb의 사이클로알킬 폐환, 771은 다이보론 식 1-3 및 X, R8/R9의 플루오렌 폐환입니다. 청구항 1 마쿠시 텍스트가 달라 분리했고 도면 직접 대조는 미확보입니다. 양쪽 조회 2026-12-23 10:55 KST.",
+      "notes": "등록 이력과 만료 예정일 표기 없음. 청구항 1 구조 그림 직접 대조 미확보. Google Patents EN/ZH HTML 그림 자리 비어 있음. 공개 Patsnap PDF 요청 403. 독립 PNG로 제공된 Patsnap 대표 그림은 소자 단면도여서 마쿠시 자료에서 제외했습니다. Patsnap SMS_8·SMS_9도 대표 개별 구조 묶음이며 청구항 1 일반식 도면은 확인되지 않았습니다.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조.",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": false,
+      "image_file": "",
+      "image_source_path": "",
+      "image_code": "Eureka",
+      "caption": "원본 도면 미제공",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": [
+        {
+          "code": "no_image",
+          "tone": "warn",
+          "title": "원본 도면 미제공",
+          "body": "공보 원문(Google Patents EN/ZH·Patsnap)에 청구항 1 마쿠시 도면 이미지가 제공되지 않아 도면을 싣지 않았습니다. 가상 도면은 만들지 않았습니다."
+        }
+      ]
+    },
+    {
+      "id": "CN122978157A",
+      "pub_number": "CN122978157A",
+      "family_id": "CN122978157A",
+      "category": "MR-TADF / 붕소",
+      "category_detail": "명세서는 B/N 축합 골격의 비대칭 폐환으로 녹색 및 깊은 녹색 협대역 발광을 구현하는 설계를 설명합니다.",
+      "legal_status": "Pending (공개 출원, 양 출처 일치)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2026-07-15",
+      "priority_date": "2026-07-15",
+      "pub_date": "2026-10-27",
+      "app_no": "CN202611056895.XA",
+      "grant_date": "",
+      "expiry_est": "",
+      "pub_number_a": "CN122978157A",
+      "title_ko": "비대칭 폐환 축합 헤테로고리 화합물과 유기 전계발광 소자",
+      "title_en": "Condensed heterocycles Compounds and compositions comprising organic electroluminescent device of the compound",
+      "summary_ko": "명세서는 B/N 축합 골격의 비대칭 폐환으로 녹색 및 깊은 녹색 협대역 발광을 구현하는 설계를 설명합니다. 식 I은 R1-R21과 Ra/Rb의 폐환을 정의합니다.",
+      "markush_image": "",
+      "markush_source": "원본 도면 미제공",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN122978157A/en",
+        "gp_zh": "https://patents.google.com/patent/CN122978157A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN122978157A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "R1-R21",
+          "abbr": "H, D, Cl, Br, F, CN, C1-50 silyl, C1-50 alkyl, C1-50 alkoxy, C3-50 Cyalkyl, C6-50 aryl, 3-50원 heteroaryl",
+          "note": "silyl은 sub.만; 기타 유기기 sub./unsub.; Cyalkyl/aryl은 고리 탄소 수, heteroaryl은 고리 원자 수"
+        },
+        {
+          "key": "Ra,Rb",
+          "abbr": "C1-50 alkyl, C3-50 Cyalkyl",
+          "note": "각각 sub./unsub. 또는 서로 연결해 sub./unsub. C3-50 Cyalkyl 폐환"
+        }
+      ],
+      "claim_count": 8,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "legal_events": [
+        {
+          "date": "2026-10-27",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2026-11-13",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 101716569. 표시 관할 CN 1개.",
+      "family_diff_note": "CN122940771A와 별도 레코드. 157은 식 I 및 R1-R21, Ra/Rb의 사이클로알킬 폐환, 771은 다이보론 식 1-3 및 X, R8/R9의 플루오렌 폐환입니다. 청구항 1 마쿠시 텍스트가 달라 분리했고 도면 직접 대조는 미확보입니다. 양쪽 조회 2026-12-23 10:55 KST.",
+      "notes": "등록 이력과 만료 예정일 표기 없음. 청구항 1 구조 그림 직접 대조 미확보. Google Patents EN/ZH HTML 그림 자리 비어 있음. 공개 Patsnap PDF 요청 403. 독립 PNG로 제공된 Patsnap 대표 그림은 소자 단면도여서 마쿠시 자료에서 제외했습니다.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조.",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "pending",
+      "status_badge": "출원공개",
+      "cat_group": "mr",
+      "has_image": false,
+      "image_file": "",
+      "image_source_path": "",
+      "image_code": "Eureka",
+      "caption": "원본 도면 미제공",
+      "applicant_short": "홍우",
+      "priority": 1,
+      "notices": [
+        {
+          "code": "no_image",
+          "tone": "warn",
+          "title": "원본 도면 미제공",
+          "body": "공보 원문(Google Patents EN/ZH·Patsnap)에 청구항 1 마쿠시 도면 이미지가 제공되지 않아 도면을 싣지 않았습니다. 가상 도면은 만들지 않았습니다."
+        }
+      ]
+    },
+    {
+      "id": "CN113583056A",
+      "pub_number": "CN113583056A",
+      "family_id": "CN113583056A",
+      "category": "착물",
+      "category_detail": "두 스파이로플루오렌을 포함한 6/5/6 네자리 고리 금속화 착물의 일반식입니다.",
+      "legal_status": "Granted / Active (CN113583056B, Google Patents B 공보)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2021-08-31",
+      "priority_date": "2021-08-31",
+      "pub_date": "2021-11-02",
+      "app_no": "CN202111011862.0A",
+      "grant_date": "2024-08-09",
+      "expiry_est": "2041-08-31",
+      "pub_number_a": "CN113583056A",
+      "title_ko": "스파이로플루오렌 기반 6/5/6 네자리 고리 금속화 백금 또는 팔라듐 발광재와 용도",
+      "title_en": "6/5/6 tetradentate cyclometalated platinum or palladium complex luminescent material based on spirofluorene-spirofluorene structure and application thereof",
+      "summary_ko": "두 스파이로플루오렌을 포함한 6/5/6 네자리 고리 금속화 착물의 일반식입니다. 구조 그림에서 중심 Pt/Pd에 N 두 자리와 C 두 자리가 배위합니다.",
+      "markush_image": "CN113583056A_markush.png",
+      "markush_source": "Google Patents 청구항 1 일반식 I (942x629 PNG) 원본 바이트 그대로. https://patentimages.storage.googleapis.com/11/b0/bf/2f33e48778db59/FDA0003238703720000011.png",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN113583056A/en",
+        "gp_zh": "https://patents.google.com/patent/CN113583056A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN113583056A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "M",
+          "abbr": "Pd, Pt",
+          "note": ""
+        },
+        {
+          "key": "Y1-Y14",
+          "abbr": "CH, N",
+          "note": "각각 독립"
+        },
+        {
+          "key": "R1-R8",
+          "abbr": "H, D, aryl, Cyalkyl, cycloalkenyl, heterocyclyl, heteroaryl, alkyl, alkenyl, alkynyl, halogen, OH, SH, NO2, CN, amino, mono-/dialkylamino, mono-/diarylamino, alkoxy, aryloxy, haloalkyl, ester, nitrile, isonitrile, alkoxycarbonyl, amido, alkoxycarbonylamino, aryloxycarbonylamino, sulfonylamino, sulfamoyl, carbamoyl, alkylthio, sulfinyl, ureido, phosphoramido, imino, sulfo, CO2H, hydrazino, sub. silyl, polymeric group 또는 조합",
+          "note": "각각 미치환 또는 1-4 치환; 인접 2개 이상 → 축합환 가능; heteroaryl은 원문에서 중복 열거"
+        }
+      ],
+      "claim_count": 9,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "legal_events": [
+        {
+          "date": "2021-11-02",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2021-11-19",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        },
+        {
+          "date": "2024-08-09",
+          "code": "GR01",
+          "title": "Patent grant"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 78240360. 표시 관할 CN 1개. 등록 공보 CN113583056B.",
+      "family_diff_note": "",
+      "notes": "Patsnap Eureka A 공보는 Pending. Google Patents에서 B 등록 공보의 Active를 확인했습니다. Google Patents 공보 PDF에서 청구항 1 그림 확인. 청구항 1 정리. 청구항 텍스트는 Y1-Y14를 명시합니다. 도면 상단 왼쪽은 Y1 표기가 반복되어 보여 라벨을 보정하지 않았습니다.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조. 공보 PDF https://patentimages.storage.googleapis.com/39/68/eb/48054a27b027d4/CN113583056A.pdf",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "granted",
+      "status_badge": "등록·존속",
+      "cat_group": "complex",
+      "has_image": true,
+      "image_file": "CN113583056A_markush.png",
+      "image_source_path": "CN113583056A_markush.png",
+      "image_code": "GP",
+      "caption": "Google Patents 청구항 1 일반식 I FDA0003238703720000011 원본",
+      "applicant_short": "홍우",
+      "priority": 2,
+      "notices": []
+    },
+    {
+      "id": "CN121510790A",
+      "pub_number": "CN121510790A",
+      "family_id": "CN121510790A",
+      "category": "소자",
+      "category_detail": "전극 사이 유기층의 발광층에 두 호스트, 센시타이저 및 녹색 발광 게스트를 조합한 소자입니다.",
+      "legal_status": "Granted / Active (CN121510790B, Google Patents B 공보)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2024-08-09",
+      "priority_date": "2024-08-09",
+      "pub_date": "2026-02-10",
+      "app_no": "CN202411094608.5A",
+      "grant_date": "2026-09-15",
+      "expiry_est": "2044-08-09",
+      "pub_number_a": "CN121510790A",
+      "title_ko": "고효율 고안정 인광 증감 녹색 발광 소자",
+      "title_en": "A high-efficiency and stable phosphorescent green light device",
+      "summary_ko": "전극 사이 유기층의 발광층에 두 호스트, 센시타이저 및 녹색 발광 게스트를 조합한 소자입니다. 식 I-IV는 재료 역할을 각각 고정합니다.",
+      "markush_image": "CN121510790A_markush.png",
+      "markush_source": "Patsnap Eureka 공개 초록 소자 단면도 (784x1000 PNG) 원본 바이트 그대로. https://images-eureka.patsnap.com/patent_img/0198a0ff-7930-48f2-b999-d82830f8cd58/CN121510790A.png",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN121510790A/en",
+        "gp_zh": "https://patents.google.com/patent/CN121510790A/zh",
+        "image_source": "https://eureka.patsnap.com/patent/CN121510790A"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "전극·유기층",
+          "abbr": "cathode, anode, 유기층 최소 1층",
+          "note": "전극 사이에 발광층 포함"
+        },
+        {
+          "key": "발광층 조성",
+          "abbr": "식 I 호스트 + 식 II 호스트 + 식 III 센시타이저 + 식 IV 녹색 발광 게스트",
+          "note": "1항에 중량비나 탠덤 제한 미기재"
+        },
+        {
+          "key": "R11-R15",
+          "abbr": "aryl, heteroaryl",
+          "note": "sub./unsub.; 각각 독립"
+        },
+        {
+          "key": "R21-R24",
+          "abbr": "H, alkyl, alkoxy",
+          "note": "유기기 sub./unsub.; 각각 독립"
+        },
+        {
+          "key": "R31-R34",
+          "abbr": "alkyl, alkoxy, silyl, aryl",
+          "note": "sub./unsub.; 각각 독립"
+        },
+        {
+          "key": "R35-R38",
+          "abbr": "alkyl, alkoxy, aryl, alkenyl",
+          "note": "sub./unsub.; R35/R36 및 R37/R38 각각 폐환 가능"
+        },
+        {
+          "key": "R39",
+          "abbr": "H, alkyl, alkoxy, aryl",
+          "note": "유기기 sub./unsub."
+        },
+        {
+          "key": "식 I-IV",
+          "abbr": "D 치환 선택 가능",
+          "note": "각 식별 독립 조건"
+        }
+      ],
+      "claim_count": 5,
+      "independent_claims": [
+        1
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "legal_events": [
+        {
+          "date": "2026-02-10",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2026-03-03",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        },
+        {
+          "date": "2026-09-15",
+          "code": "GR01",
+          "title": "Patent grant"
+        }
+      ],
+      "family": "Google Patents 패밀리 ID 98665741. 표시 관할 CN 1개. 등록 공보 CN121510790B.",
+      "family_diff_note": "",
+      "notes": "Patsnap Eureka A 공보는 Pending. Google Patents에서 B 등록 공보의 Active를 확인했습니다. 청구항 1 구조 그림 직접 대조 미확보. Google Patents EN/ZH HTML 그림 자리 비어 있음. 공개 Patsnap PDF 요청 403. 청구항 1 정리. 500-550 nm 및 FWHM 30 nm 미만은 종속항 2의 조건입니다. 청구항 1의 식 I-IV 도면은 미확보이며 원본 소자 단면도를 보존했습니다.",
+      "checked_at": "2026-12-23 10:55 KST",
+      "source": "Google Patents EN/ZH 및 Patsnap Eureka 공개 페이지 실시간 조회. 청구항 1 ZH 대조.",
+      "original_research": "new",
+      "title_original_lang": "zh(번역)",
+      "batch": "batch3_4",
+      "pub_kind": "A",
+      "status_group": "granted",
+      "status_badge": "등록·존속",
+      "cat_group": "complex",
+      "has_image": true,
+      "image_file": "CN121510790A_markush.png",
+      "image_source_path": "CN121510790A_markush.png",
+      "image_code": "Eureka",
+      "caption": "Patsnap Eureka 공개 초록 소자 단면도 원본 · 청구항 1 식 I~IV 도면은 미확보",
+      "applicant_short": "홍우",
+      "priority": 2,
+      "notices": [
+        {
+          "code": "device_cross_section",
+          "tone": "info",
+          "title": "도면 안내 · 청구항 1 식 도면 아님",
+          "body": "표시 도면은 Patsnap Eureka 공개 초록의 소자 단면도 원본입니다. 청구항 1의 식 I~IV 도면은 확보되지 않아 싣지 못했습니다."
+        }
+      ]
+    },
+    {
+      "id": "CN110003257B",
+      "pub_number": "CN110003257B",
+      "family_id": "CN110003257B",
+      "category": "기타 / 비-MR",
+      "category_detail": "TADF · BF2 N-B-O 도너-억셉터 (다중공명 MR-TADF 아님)",
+      "legal_status": "Active (등록·존속)",
+      "applicant": "홍우 (Zhejiang Hongwu Technology Co., Ltd.)",
+      "filing_date": "2019-04-23",
+      "pub_date": "2019-07-12",
+      "grant_date": "2021-09-21",
+      "expiry_est": "2039-04-23",
+      "title_ko": "디플루오로 질소–붕소–산소 헤테로환 억셉터 구조 단위를 함유하는 유기 발광 재료 및 그 응용",
+      "title_en": "Organic luminescent material containing nitrogen difluoride-boron-oxygen heterocyclic acceptor structural unit and application thereof",
+      "summary_ko": "고친전자성 디플루오로 질소–붕소–산소(BF2 N-B-O) 헤테로환 구조 단위를 억셉터로 쓰고 여러 도너(D1)와 조합하는 유기 발광 재료. 고양자효율·발광색 조절 용이·우수한 소자 성능·고휘도의 열활성 지연형광(TADF) 소재를 이루며, 청구항 1은 통식 (1)의 화합물에 한정된다.",
+      "markush_image": "CN110003257B_markush.png",
+      "markush_source": "Google Patents CN110003257B 청구항 1 도면 FDA0003167230060000011 (680×645 PNG) 원본 그대로. 같은 페이지에서 PDF(CN110003257B.pdf)도 제공됨. 청구항 1의 도너 D1 6종 구조 도면은 FDA0003167230060000012 → CN110003257B_donor_D1.png로 별도 보존.",
+      "links": {
+        "gp_en": "https://patents.google.com/patent/CN110003257B/en",
+        "gp_zh": "https://patents.google.com/patent/CN110003257B/zh",
+        "image_source": "https://patentimages.storage.googleapis.com/2a/ef/c9/722c0604195471/FDA0003167230060000011.png"
+      },
+      "claim1_abbrev": [
+        {
+          "key": "골격",
+          "abbr": "통식 (1) — BF2 N-B-O 헤테로환 억셉터 + 도너 D1 (D–A형 TADF)",
+          "note": "B 청구항 1 (독립항). 다중공명(MR) 코어 아님 — B 원자에 F 2개가 붙은 BF2 억셉터"
+        },
+        {
+          "key": "Ra1, Rb1, Rc1",
+          "abbr": "H, D, C1-24 alkyl, C1-24 alkoxy, C3-24 Cyalkyl, C1-24 ether, C1-24 heterocyclyl, C4-24 aryl, C4-24 aryloxy, halogen, cyano 또는 조합",
+          "note": "각각 독립"
+        },
+        {
+          "key": "m1, n1, k1",
+          "abbr": "m1 0-4 · n1 0-3 · k1 0-4",
+          "note": "Ra1·Rb1·Rc1의 개수"
+        },
+        {
+          "key": "도너 D1",
+          "abbr": "6종 구조 중 하나 — diarylamine, acridine, N-substituted carbazole, phenoxazine, phenothiazine, carbazole",
+          "note": "원문 '하기 구조 중 하나'. 원본 도면 CN110003257B_donor_D1.png"
+        },
+        {
+          "key": "R1~R4, R7, R8, R10~R15",
+          "abbr": "H, D, C1-24 alkyl, C1-24 alkoxy, C3-24 Cyalkyl, C1-24 ether, C1-24 heterocyclyl, C4-24 aryl, C4-24 aryloxy, halogen, cyano 또는 조합",
+          "note": "도너 D1의 치환기 · 인접 2개 치환기 융합 고리 가능"
+        },
+        {
+          "key": "o1, p1 · q1~z1",
+          "abbr": "o1, p1 0-5 · q1, r1, s1, t1, u1, v1, w1, x1, y1, z1 0-4",
+          "note": "도너 D1 치환기 개수"
+        },
+        {
+          "key": "약어",
+          "abbr": "Cyalkyl = 고리형 알킬 · ether = 에테르 기 · heterocyclyl = 헤테로환 기 · aryloxy = 아릴옥시",
+          "note": ""
+        }
+      ],
+      "family_diff_note": "CN110003257A (2019-07-12 공개) → CN110003257B (2021-09-21 등록, 동일 출원 CN201910330790.2; 해외 패밀리 없음). A 청구항 1 = 통식 (1) 또는 (2)의 2종 골격 + 아미노·실릴 치환기 포함; B 청구항 1 = 통식 (1) 단독으로 축소, Ra/Rb/Rc 치환기에서 아미노·실릴 계열 삭제. B 청구항 2~4는 종속 재료 청구항, 5는 OLED 발광재료·호스트·기능층 용도 청구항(독립).",
+      "notes": "Google Patents CN110003257B EN/ZH 라이브 조회 2026-12-23 10:43 KST · 법적 이벤트 PB01 2019-07-12 → SE01 2019-08-06 → GR01 2021-09-21 · 현 상태 Active · 예상 만료 2039-04-23. 발명자 3명. Google Patents에 이미지 46개(PDF 포함) 존재. 청구항 1·2 본문의 일부 용어는 기계번역 품질이 낮아 ZH 원문 기준으로 작성. 카테고리: 실체는 TADF 소재(도너–BF2 억셉터)로 MR-TADF가 아니므로 '기타 / 비-MR'로 분류 — 붕소(BF2) 함유이나 다중공명 골격 아님.",
+      "title_original_lang": "zh(번역)",
+      "app_no": "CN201910330790.2",
+      "priority_date": "2019-04-23",
+      "pub_number_a": "CN110003257A",
+      "claim_count": 5,
+      "independent_claims": [
+        1,
+        5
+      ],
+      "dependent_claims": [
+        2,
+        3,
+        4
+      ],
+      "inventor_count": 3,
+      "legal_events": [
+        {
+          "date": "2019-07-12",
+          "code": "PB01",
+          "title": "Publication"
+        },
+        {
+          "date": "2019-08-06",
+          "code": "SE01",
+          "title": "Entry into force of request for substantive examination"
+        },
+        {
+          "date": "2021-09-21",
+          "code": "GR01",
+          "title": "Patent grant"
+        }
+      ],
+      "family": "CN110003257A → CN110003257B (동일 출원) · 해외 패밀리 없음",
+      "checked_at": "2026-12-23 10:46 KST",
+      "source": "Google Patents CN110003257B EN/ZH live (이미지·PDF 포함) + CNIPA 공개공보 CN110003257A PDF",
+      "original_research": "new",
+      "batch": "batch1",
+      "pub_kind": "B",
+      "status_group": "granted",
+      "status_badge": "등록·존속",
+      "cat_group": "other",
+      "has_image": true,
+      "image_file": "CN110003257B_markush.png",
+      "image_source_path": "CN110003257B_markush.png",
+      "image_code": "GP",
+      "caption": "FDA0003167230060000011 · 등록 B 청구항 1 통식 (1) 원본",
+      "applicant_short": "홍우",
+      "priority": 3,
+      "notices": []
+    }
+  ]
+}
